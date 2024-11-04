@@ -1,8 +1,6 @@
 import Image from "next/image";
-import Hello from "./landing-page/HeroSection";
+import Navbar from "./landing-page/navbar1";
 
 export default function Home() {
-  return (
-    <Hello />
-  );
+  return <Navbar />;
 }
