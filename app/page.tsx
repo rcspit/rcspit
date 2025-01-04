@@ -3,6 +3,10 @@ import Hello from "./landing-page/HeroSection";
 
 export default function Home() {
   return (
-    <Hello />
+
+    <section >
+      <Hello />
+    </section>
+
   );
 }
