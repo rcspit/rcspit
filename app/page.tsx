@@ -1,6 +1,7 @@
 import Image from "next/image";
-import Component from "./landing-page/index";
+import Navbar from "./landing-page/navbar1";
 
 export default function Home() {
-  return <Component />;
+  return <Navbar />;
 }
+

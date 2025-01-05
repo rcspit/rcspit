@@ -1,0 +1,182 @@
+/* Base Section Styles */
+.impact-section {
+    position: relative;
+    background: linear-gradient(to bottom right, #2563eb, #1e40af);
+    color: white;
+    padding: 5rem 0;
+    overflow: hidden;
+  }
+  
+  /* Floating Background Animations */
+  .impact-floating-bg {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.1;
+  }
+  
+  .impact-floating-bg-1 {
+    top: 0;
+    left: 0;
+    width: 400px;
+    height: 400px;
+    background: white;
+    animation: float 15s ease-in-out infinite;
+  }
+  
+  .impact-floating-bg-2 {
+    bottom: 0;
+    right: 0;
+    width: 400px;
+    height: 400px;
+    background: #60a5fa;
+    animation: float 15s ease-in-out infinite;
+    animation-delay: -7s;
+  }
+  
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+  
+  /* Container and Title */
+  .impact-container {
+    position: relative;
+    z-index: 10;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+  
+  .impact-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    animation: fadeIn 0.8s ease-out forwards;
+  }
+  
+  /* Grid and Card */
+  .impact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+  
+  .impact-card-container {
+    opacity: 0;
+    animation: fadeIn 0.8s ease-out forwards;
+  }
+  
+  .impact-card {
+    position: relative;
+    background: white;
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    text-align: center;
+    overflow: hidden;
+    transform: scale(1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .impact-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  .impact-card-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom right, #e0f2fe, #bae6fd);
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: 1;
+  }
+  
+  .impact-card:hover .impact-card-bg {
+    opacity: 1;
+  }
+  
+  .impact-card-icon {
+    z-index: 2;
+    position: relative;
+    background: #2563eb;
+    color: white;
+    font-size: 2.5rem;
+    border-radius: 50%;
+    padding: 1rem;
+    display: inline-block;
+  }
+  
+  .impact-card-title {
+    z-index: 2;
+    position: relative;
+    font-size: 1.5rem;
+    color: #1e40af;
+    margin-top: 1rem;
+    font-weight: bold;
+  }
+  
+  .impact-card-value {
+    z-index: 2;
+    position: relative;
+    font-size: 2rem;
+    color: #1e3a8a;
+    font-weight: bold;
+  }
+  
+  /* Description Section */
+  .impact-description {
+    text-align: center;
+    margin-top: 3rem;
+  }
+  
+  .impact-description-title {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    color: #bfdbfe;
+  }
+  
+  .impact-description-text {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: #e0f2fe;
+  }
+  
+  .impact-cta {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.75rem 2rem;
+    background: white;
+    color: #2563eb;
+    font-weight: bold;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: background 0.3s, transform 0.3s;
+  }
+  
+  .impact-cta:hover {
+    background: #bfdbfe;
+    transform: scale(1.05);
+  }
+  
+  /* Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
