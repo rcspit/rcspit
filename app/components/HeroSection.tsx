@@ -1,6 +1,5 @@
 "use client"
 
-import { useState, useEffect } from 'react'
 import Image from 'next/image'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useImageGallery } from '../hooks/useImageGallery'
@@ -9,7 +8,7 @@ const ImageHeroSection = () => {
   const { images, randomIndex } = useImageGallery(27, 9)
 
   return (
-    <div className="relative w-full h-screen overflow-hidden">
+    <div className="relative w-full h-screen overflow-hidden top-16">
       <div className="grid grid-cols-3 grid-rows-3 h-full gap-1">
         {images.slice(0, 9).map((src, index) => (
           <motion.div
