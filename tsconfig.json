@@ -21,6 +21,6 @@
       "@/*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "app/components/PuzzleAnimation.jsx", "app/components/TeamPage.tsx", "app/components/TeamMemberSpotlight.jsx", "app/landing-page/About.tsx"],
   "exclude": ["node_modules"]
 }
