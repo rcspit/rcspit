@@ -113,7 +113,6 @@ const list2223 = [
     para: "Go mad for mangoes at our tropical fruit festival!",
   },
 ];
-
 export default function Home() {
   const [selectedYear, setSelectedYear] = useState(list2324);
   const [displayedYear, setDisplayedYear] = useState("2023 - 2024");
@@ -136,7 +135,7 @@ export default function Home() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.5 }}
-      className="container mx-auto px-4 py-8"
+      className="container mx-auto px-6 py-8" // Update 2: Added more horizontal padding
     >
       <header className="text-center mb-12">
         <motion.h1 
@@ -192,7 +191,7 @@ export default function Home() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
           transition={{ duration: 0.3 }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-4" // Update 1: Increased gap and added padding
         >
           <CardComponent items={selectedYear} />
         </motion.section>
@@ -200,6 +199,8 @@ export default function Home() {
     </motion.div>
   );
 }
+
+
 
 
 

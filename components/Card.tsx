@@ -1,3 +1,5 @@
+'use client';
+
 import Image from 'next/image';
 import { useState, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -36,11 +38,11 @@ const Card: React.FC<CardItem> = ({ title, images, price, para }) => {
 
   return (
     <motion.div 
-      className="bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-100 hover:shadow-2xl"
-      whileHover={{ scale: 1.05 }}
+      className="bg-white rounded-xl overflow-hidden shadow-md transition-all duration-100 hover:shadow-lg w-full max-w-xs mx-auto"
+      whileHover={{ scale: 1.03 }}
       transition={{ type: "spring", stiffness: 100 }}
     >
-      <div className="relative h-64">
+      <div className="relative h-48">
         <AnimatePresence initial={false}>
           <motion.div
             key={currentImage}
@@ -60,24 +62,24 @@ const Card: React.FC<CardItem> = ({ title, images, price, para }) => {
         </AnimatePresence>
         <button
           onClick={prevImage}
-          className="absolute left-2 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-2 rounded-full z-10 hover:bg-opacity-75 transition-all duration-300"
+          className="absolute left-1 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-1 rounded-full z-10 hover:bg-opacity-75 transition-all duration-300 text-sm"
           aria-label="Previous image"
         >
           &#10094;
         </button>
         <button
           onClick={nextImage}
-          className="absolute right-2 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-2 rounded-full z-10 hover:bg-opacity-75 transition-all duration-300"
+          className="absolute right-1 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-1 rounded-full z-10 hover:bg-opacity-75 transition-all duration-300 text-sm"
           aria-label="Next image"
         >
           &#10095;
         </button>
-        <div className="absolute bottom-2 left-1/2 transform -translate-x-1/2 flex space-x-2">
+        <div className="absolute bottom-1 left-1/2 transform -translate-x-1/2 flex space-x-1">
           {images.map((_, index) => (
             <button
               key={index}
               onClick={() => setCurrentImage(index)}
-              className={`w-2 h-2 rounded-full ${
+              className={`w-1.5 h-1.5 rounded-full ${
                 index === currentImage ? 'bg-white' : 'bg-gray-400'
               }`}
               aria-label={`Go to image ${index + 1}`}
@@ -86,15 +88,17 @@ const Card: React.FC<CardItem> = ({ title, images, price, para }) => {
         </div>
       </div>
       <div className="p-6 text-center">
-        <h3 className="text-2xl font-semibold text-sky-800 mb-2">{title}</h3>
-        <p className="text-sky-600 font-bold mb-4">{price}</p>
-        <p className="text-gray-600">{para}</p>
+        <h3 className="text-xl font-semibold text-sky-800 mb-1">{title}</h3>
+        <p className="text-sky-600 font-bold mb-2 text-sm">{price}</p>
+        <p className="text-gray-600 text-sm">{para}</p>
       </div>
     </motion.div>
   );
 };
 
 export default CardComponent;
+
+
 
 
 

@@ -9,8 +9,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: 'Events Page',
-  description: 'Browse our upcoming events',
+  title: 'Home Page',
 };
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
