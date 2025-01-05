@@ -65,7 +65,7 @@ export default function Navbar() {
                 className={`group flex items-center px-3 py-2 text-md font-medium transition-colors ${
                   activeItem === item.href
                     ? hasScrolled ? "text-blue-400" : "text-blue-600"
-                    : hasScrolled ? (activeItem === "/" || activeItem === "/team") ? "text-gray-500": "text-gray-600 hover:text-white" : "text-gray-800 hover:text-blue-400"
+                    : hasScrolled ? (activeItem === "/" || activeItem === "/team") ? "text-gray-500 hover:text-blue-600": "text-gray-600 hover:text-blue-600" : "text-gray-800 hover:text-blue-400"
                 }`}
                 onClick={() => setActiveItem(item.href)}
               >
