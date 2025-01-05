@@ -21,10 +21,6 @@
       "@/*": ["./*"]
     }
   },
-<<<<<<< HEAD
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "app/landing-page/HeroSection.jsx"],
-=======
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "app/components/PuzzleAnimation.jsx", "app/components/TeamPage.tsx", "app/components/TeamMemberSpotlight.jsx", "app/landing-page/About.tsx"],
->>>>>>> 5b97f96b3cd0b42159a225c7bfe8bfd0129cc9d7
   "exclude": ["node_modules"]
 }
