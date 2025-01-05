@@ -2,17 +2,17 @@ import { useState, useEffect } from 'react'
 
 export const useImageGallery = (totalImages: number, displayedImages: number) => {
   const [images, setImages] = useState<string[]>([])
-  const [randomIndex, setRandomIndex] = useState(0)
+  const [randomIndex, setRandomIndex] = useState<number>(-1)
 
   useEffect(() => {
-    // Simulate loading images from the public folder
-    setImages(Array.from({ length: totalImages }, (_, i) => `/images/image${i + 1}.jpg`))
+    const imageUrls = Array.from({ length: totalImages }, (_, i) => `/placeholder.svg?height=400&width=600&text=Image${i + 1}`)
+    setImages(imageUrls)
   }, [totalImages])
 
   useEffect(() => {
     const interval = setInterval(() => {
       setRandomIndex(Math.floor(Math.random() * displayedImages))
-    }, 5000)
+    }, 3000)
 
     return () => clearInterval(interval)
   }, [displayedImages])

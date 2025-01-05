@@ -1,4 +1,4 @@
-import ImageHeroSection from "./components/HeroSection";
+import ImageHeroSection from "./landing-page/HeroSection";
 import ContactPage from "./landing-page/ContactUs";
 import About from "./landing-page/About";
 import Navbar from "./landing-page/Navbar";
@@ -9,16 +9,15 @@ import Footer from "./landing-page/Footer";
 
 export default function Home() {
   return (
-  <>
-    <Navbar />
-    <ImageHeroSection />
-    <About />
-    <ImpactSection />
-    <Counter />
-    <Testimonials />
-    <ContactPage />
-    <Footer />
-  </>
+    <>
+      <Navbar />
+      <ImageHeroSection />
+      {/* <About />
+      <ImpactSection />
+      <Counter />
+      <Testimonials />
+      <ContactPage />
+      <Footer /> */}
+    </>
   );
 }
-
