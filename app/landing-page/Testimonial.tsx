@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 "use client";
 
 import { useRef } from "react";
@@ -6,6 +7,7 @@ import { useInView } from "framer-motion";
 import { Quote } from "lucide-react";
 
 import { cn } from "@/lib/utils";
+import SectionWrapper from "../hoc/SectionWrapper";
 
 const testimonials: {
   comment: string;
@@ -82,13 +84,13 @@ function Testimonial({
   );
 }
 
-export default function Testimonials() {
+const Testimonials = () => {
   const { theme } = useTheme();
   const lineColor = theme === "dark" ? "#ffffff12" : "#444cf710";
 
   return (
     <div
-      className="relative mt-16 flex flex-col gap-2 overflow-hidden px-4 py-16"
+      className="relative my-8 flex flex-col gap-2 overflow-hidden px-4 py-16"
       style={{
         backgroundImage: `linear-gradient(${lineColor} 1px, transparent 1px), linear-gradient(to right, ${lineColor} 1px, transparent 1px)`,
         backgroundSize: "80px 30px",
@@ -116,3 +118,5 @@ export default function Testimonials() {
     </div>
   );
 }
+
+export default SectionWrapper(Testimonials, "testimonials");

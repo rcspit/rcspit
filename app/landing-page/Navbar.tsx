@@ -12,10 +12,11 @@ interface NavItem {
 
 const navItems: NavItem[] = [
   { href: "/", label: "Home"},
-  { href: "/aim", label: "About"},
+  { href: "#about", label: "About"},
   { href: "/team", label: "Team" },
   { href: "/events", label: "Events" },
-  { href: "/contact", label: "Contact"},
+  { href: "#testimonials", label: "Testimonials"},
+  { href: "#contact", label: "Contact"},
 ]
 
 export default function Navbar() {
@@ -48,13 +49,13 @@ export default function Navbar() {
 
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-      hasScrolled ? "bg-transparent shadow-md backdrop-blur-md" : "bg-white"
+      hasScrolled ? "bg-white/60 shadow-md backdrop-blur-md" : "bg-white"
     }`}>
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           <Link href="/" className="flex items-center space-x-2">
             <img src="../images/rc_logo_trans.png" alt="" className="size-12"/>
-            <span className={`text-xl font-semibold ${hasScrolled ? "text-white" : "text-gray-800"}`}>Rotaract Club of S.P.I.T</span>
+            <span className={`text-xl font-semibold ${hasScrolled ? "text-gray-800" : "text-gray-800"}`}>Rotaract Club of S.P.I.T</span>
           </Link>
           <nav className="hidden md:flex space-x-1">
             {navItems.map((item) => (
@@ -64,7 +65,7 @@ export default function Navbar() {
                 className={`group flex items-center px-3 py-2 text-md font-medium transition-colors ${
                   activeItem === item.href
                     ? hasScrolled ? "text-blue-400" : "text-blue-600"
-                    : hasScrolled ? (activeItem === "/" || activeItem === "/team") ? "text-gray-500": "text-gray-100 hover:text-white" : "text-gray-800 hover:text-blue-400"
+                    : hasScrolled ? (activeItem === "/" || activeItem === "/team") ? "text-gray-500": "text-gray-600 hover:text-white" : "text-gray-800 hover:text-blue-400"
                 }`}
                 onClick={() => setActiveItem(item.href)}
               >

@@ -106,6 +106,14 @@ body {
   }
 }
 
+.animation-delay-2000 {
+  animation-delay: 1s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 2s;
+}
+
 .animate-gradient-x {
   background-size: 400% 400%;
   animation: gradient-x 15s ease infinite;

@@ -1,90 +1,23 @@
+"use client";
+
 import { motion } from "framer-motion";
+import SectionWrapper from "../hoc/SectionWrapper";
 
-export default function Impact() {
+const About = () => {
   return (
-    <section
-      className="container mx-auto px-4 py-16 md:py-24"
-      style={{
-        maxWidth: "1280px",
-        margin: "0 auto",
-        display: "flex",
-        alignItems: "center",
-        gap: "2rem",
-        flexDirection: "column",
-      }}
-    >
-      <style jsx>{`
-        @media (min-width: 768px) {
-          .container {
-            flex-direction: row;
-            justify-content: space-between;
-          }
-        }
-
-        .text-title {
-          font-size: 2.5rem;
-          font-weight: bold;
-          color: #333;
-        }
-
-        .text-title span {
-          color: #00bcd4;
-        }
-
-        .text-muted-foreground {
-          color: #6c757d;
-          line-height: 1.6;
-        }
-
-        .relative {
-          position: relative;
-          width: 12rem;
-          height: 12rem;
-        }
-
-        @media (min-width: 768px) {
-          .relative {
-            width: 16rem;
-            height: 16rem;
-          }
-        }
-
-        .bg-blue-500 {
-          background: linear-gradient(135deg, #00bcd4, #1e90ff);
-          border-radius: 9999px;
-          animation: spin 12s linear infinite;
-        }
-
-        @keyframes spin {
-          from {
-            transform: rotate(0deg);
-          }
-          to {
-            transform: rotate(360deg);
-          }
-        }
-
-        .logo-text {
-          font-weight: bold;
-          color: white;
-          font-size: 1.5rem;
-          text-align: center;
-        }
-      `}</style>
-
+    <section className="container mx-auto px-4 py-16 md:py-24 max-w-[1280px]">
       <div className="grid gap-8 md:grid-cols-2 items-center">
         {/* Left Section: About Us */}
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5 }}
-          className="space-y-6"
-          style={{ maxWidth: "50%", textAlign: "left" }}
+          className="space-y-6 max-w-xl"
         >
-          <h2 className="text-title">
-            About <span>Us</span>
+          <h2 className="text-4xl font-bold text-gray-800">
+            About <span className="text-cyan-400">Us</span>
           </h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-lg text-gray-600 leading-relaxed">
             Rotaract club of S.P.I.T. is an institution-based Rotaract club
             belonging to Rotaract district 3141. It is sponsored by the Rotary
             Club of Mumbai Juhu. The club was chartered in 2012. We promote
@@ -100,10 +33,13 @@ export default function Impact() {
           transition={{ duration: 0.5 }}
           className="flex justify-center md:justify-end"
         >
-          <div className="relative">
-            <div className="absolute inset-0 bg-blue-500">
+          <div className="relative w-48 h-48 md:w-64 md:h-64">
+            <div 
+              className="absolute inset-0 rounded-full animate-spin-slow bg-gradient-to-br from-cyan-400 to-blue-500"
+              style={{ animationDuration: '12s' }}
+            >
               <svg
-                className="w-full h-full"
+                className="w-full h-full text-white"
                 viewBox="0 0 100 100"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
@@ -128,7 +64,7 @@ export default function Impact() {
               </svg>
             </div>
             <div className="absolute inset-0 flex items-center justify-center">
-              <span className="logo-text">RC-SPIT</span>
+              <span className="text-2xl font-bold text-white">RC-SPIT</span>
             </div>
           </div>
         </motion.div>
@@ -136,3 +72,7 @@ export default function Impact() {
     </section>
   );
 }
+
+export default SectionWrapper(About, 'about');
+
+

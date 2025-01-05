@@ -1,7 +1,9 @@
+"use client";
+
 import React from "react";
 import CountUp from "react-countup";
 
-const styles = {
+const styles: { [key: string]: React.CSSProperties } = {
   background: {
     minHeight: "400px",
     width: "100%",
@@ -61,7 +63,7 @@ function Counter() {
 
         <div style={styles.section}>
           <div style={styles.quote}>
-            <p>"The best way to </p>
+            <p>The best way to </p>
             <p>find yourself is </p>
             <p>by lossing yourslef</p>
             <p>in Service of others</p>
