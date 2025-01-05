@@ -1,8 +1,9 @@
-import Image from "next/image";
-import Hello from "./landing-page/HeroSection";
+import Testimonials from "./landing-page/Testimonial";
 
 export default function Home() {
   return (
-    <Hello />
+  <>
+    <Testimonials />
+  </>
   );
 }
