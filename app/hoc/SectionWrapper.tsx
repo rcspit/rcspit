@@ -12,9 +12,6 @@ const SectionWrapper = (Component: React.ComponentType, idName: string) =>
         viewport={{ once: true, amount: 0.25 }}
         className={`mx-auto relative z-0 `}
       >
-        <span className='hash-span' id={idName}>
-          &nbsp;
-        </span>
         <Component />
       </motion.section>
     );

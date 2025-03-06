@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { useImageGallery } from "../hooks/useImageGallery";
+import HeroSectionTextHover from "@/components/animata/hero/hero-section-text-hover";
 
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   className?: string;
@@ -44,7 +45,7 @@ const ImageHeroSection = () => {
       <span
         key={index}
         className={
-          index === 0 ? "text-4xl md:text-6xl font-bold" : "text-xl md:text-2xl"
+          index === 0 ? "text-5xl md:text-7xl font-bold" : "text-xl md:text-2xl"
         }
       >
         {line}
@@ -84,26 +85,34 @@ const ImageHeroSection = () => {
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   className="object-cover transition-transform duration-500 hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-black bg-opacity-40 transition-opacity duration-300 hover:opacity-0"></div>
+                <div className="absolute inset-0 bg-black bg-opacity-50 transition-opacity duration-300 hover:opacity-0"></div>
               </motion.div>
             </AnimatePresence>
           </motion.div>
         ))}
       </div>
-      <div className="absolute inset-0 flex items-center justify-center">
+      <div className="absolute inset-0 flex items-center justify-center mt-28">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.5 }}
           className="text-center"
         >
-          <h1 className="text-white mb-4 px-6 py-3 shadow-lg whitespace-pre-line">
+          <h1 className="text-white mb-4 px-6 py-3 ">
             {formatText(text)}
             <span className="animate-pulse text-sky-300">|</span>
           </h1>
-          <Button className="bg-sky-500 hover:bg-sky-600 text-lg mt-4">
+          {/* <Button className="bg-sky-500 hover:bg-sky-600 text-lg mt-4">
             Learn More
-          </Button>
+          </Button> */}
+          <HeroSectionTextHover/>
+           {/* <motion.button
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              className="px-8 py-3 bg-blue-600 text-white rounded-full font-medium text-lg shadow-lg hover:bg-blue-700 transition-colors"
+            >
+              Join Us
+            </motion.button> */}
         </motion.div>
       </div>
     </div>

@@ -14,6 +14,7 @@ import {
 } from "@/components/ui/select"
 import TextMosaicAnimation from "./PuzzleAnimation"
 import { AuroraBackground } from "@/components/ui/aurora-background"
+import Footer from "../landing-page/Footer"
 
 // Department colors - more vibrant
 
@@ -348,12 +349,13 @@ const executiveCore = [
               style={{ y: headingY, opacity: headingOpacity }}
               className="text-center mb-16"
             >
-              {/* <h1 className="text-6xl font-extrabold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-300">
-                Meet The Team
-              </h1>
-              <p className="text-xl text-gray-600 font-light">
-                The passionate individuals behind Rotaract Club of SPIT
-              </p> */}
+            
+{/* <h1 className="text-7xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-300">
+  Meet The Team
+</h1>
+<p className="text-2xl text-gray-600 font-light">
+  The passionate individuals behind Rotaract Club of SPIT
+</p> */}
             </motion.div>
   
             {/* Executive Core */}
@@ -362,12 +364,12 @@ const executiveCore = [
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
-                className="text-5xl font-bold text-center pb-10 mb-12 bg-clip-text underline text-transparent bg-gradient-to-r from-blue-800 to-blue-300"
+                className="text-6xl font-bold text-center pb-10 mb-12 bg-clip-text underline text-transparent bg-gradient-to-r from-blue-800 to-blue-300"
               >
                 Executive Core
               </motion.h2>
               <div className="flex justify-center items-center">
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-14">
                   {executiveCore.map((member) => (
                     <motion.div
                       key={member.name}
@@ -408,8 +410,8 @@ const executiveCore = [
                           </div>
                         </div>
                         <div className="p-6 bg-blue-200 rounded-[0_0_0_0] -mt-4 relative z-10 text-center">
-                          <h3 className="text-xl font-bold text-gray-900">Rtr. {member.name}</h3>
-                          <p className="text-lg text-gray-600">{member.position}</p>
+                          <h3 className="text-2xl font-bold text-gray-900">Rtr. {member.name}</h3>
+                          <p className="text-xl text-gray-800">{member.position}</p>
                         </div>
                       </div>
                     </motion.div>
@@ -423,26 +425,28 @@ const executiveCore = [
               <motion.h2 
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                className="text-5xl font-bold text-center mb-12 bg-clip-text underline  text-transparent bg-gradient-to-r from-blue-800 to-blue-300"
+                className="text-6xl font-bold text-center mb-12 bg-clip-text underline  text-transparent bg-gradient-to-r from-blue-800 to-blue-300"
                 >
                 Board of Directors
               </motion.h2>
       
-              <div className="flex justify-end mb-8">
-                <Select onValueChange={setFilter}>
-                  <SelectTrigger className="w-[240px] bg-blue-400 text-white hover:bg-blue-500">
-                    <SelectValue placeholder="Department"/>
-                  </SelectTrigger>
-                  <SelectContent className="bg-white text-gray-800">
-                    <SelectItem value="All">All Departments</SelectItem>
-                    {Object.keys(directorsByDept).map((dept) => (
-                      <SelectItem key={dept} value={dept}>
-                        {dept}
-                      </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
-              </div>
+              <div className="flex justify-end mb-12">
+              <Select onValueChange={setFilter}>
+                <SelectTrigger className="w-[280px] bg-gradient-to-r from-blue-500 to-blue-600 text-white hover:from-blue-600 hover:to-blue-700 text-lg py-6 rounded-md border-0">
+                  <SelectValue placeholder="Filter by Department" />
+                </SelectTrigger>
+                <SelectContent className="bg-white text-gray-800 text-lg rounded-md border border-blue-100">
+                  <SelectItem value="All" className="py-3">
+                    All Departments
+                  </SelectItem>
+                  {Object.keys(directorsByDept).map((dept) => (
+                    <SelectItem key={dept} value={dept} className="py-3">
+                      {dept}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
 
               {Object.entries(directorsByDept)
                 .filter(([dept]) => filter === "All" || dept === filter)
@@ -509,8 +513,8 @@ const executiveCore = [
                               </div>
                             </div>
                             <div className="p-6 bg-white text-blue-500 relative z-10 text-center">
-                              <h3 className="text-xl font-bold">{member.name}</h3>
-                              <p className="text-lg opacity-75">{member.position}</p>
+                              <h3 className="text-2xl font-bold">{member.name}</h3>
+                              <p className="text-xl opacity-75">{member.position}</p>
                             </div>
                           </div>
                         </motion.div>
@@ -522,10 +526,9 @@ const executiveCore = [
             </section>
           </div>
   
-          <section>
-            <TextMosaicAnimation members={[...executiveCore, ...boardOfDirectors, ...boardOfDirectors, ...boardOfDirectors]} />
-          </section> 
+          
         </div>
+        
       </AuroraBackground>
     );
   }

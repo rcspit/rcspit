@@ -10,14 +10,12 @@ import Footer from "./landing-page/Footer";
 export default function Home() {
   return (
     <>
-      <Navbar />
       <ImageHeroSection />
-      {/* <About />
+      <About />
       <ImpactSection />
       <Counter />
       <Testimonials />
       <ContactPage />
-      <Footer /> */}
     </>
   );
 }

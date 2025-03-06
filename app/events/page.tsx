@@ -4,6 +4,7 @@ import { useState } from "react";
 import CardComponent from "@/components/Card";
 import { Dropdown, DropdownTrigger, DropdownMenu, DropdownItem, Button } from "@nextui-org/react";
 import { motion, AnimatePresence } from 'framer-motion';
+import Navbar from "../landing-page/Navbar";
 
 const list2425 = [
   {
@@ -131,77 +132,80 @@ export default function Home() {
   };
 
   return (
-    <motion.div 
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 0.5 }}
-      className="container mx-auto px-6 py-8" // Update 2: Added more horizontal padding
-    >
-      <header className="text-center mb-12">
-        <motion.h1 
-          initial={{ y: -50, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{ delay: 0.2, duration: 0.5 }}
-          className="text-5xl font-bold text-sky-900 mb-4"
-        >
-          Our Events
-        </motion.h1>
-        <motion.div 
-          initial={{ scaleX: 0 }}
-          animate={{ scaleX: 1 }}
-          transition={{ delay: 0.5, duration: 0.5 }}
-          className="w-24 h-1 bg-sky-500 mx-auto"
-        ></motion.div>
-      </header>
+    <>
+      <Navbar />
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.5 }}
+        className="min-h-screen bg-gradient-to-b from-blue-50 to-white py-32 px-6"
+      >
+        <header className="text-center mb-16">
+          <motion.h1
+            initial={{ y: -50, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ delay: 0.2, duration: 0.5 }}
+            className="text-6xl font-bold text-sky-900 mb-6"
+          >
+            Our Events
+          </motion.h1>
+          <motion.div
+            initial={{ scaleX: 0 }}
+            animate={{ scaleX: 1 }}
+            transition={{ delay: 0.5, duration: 0.5 }}
+            className="w-24 h-1.5 bg-sky-500 mx-auto rounded-full"
+          ></motion.div>
+        </header>
 
-      <section className="relative mb-8">
-        <motion.h2 
-          key={displayedYear}
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.3 }}
-          className="text-4xl font-semibold text-sky-800 text-center"
-        >
-          {displayedYear}
-        </motion.h2>
-        <div className="absolute right-0 top-1/2 transform -translate-y-1/2">
-          <Dropdown>
-            <DropdownTrigger>
-              <Button className="bg-sky-600 hover:bg-sky-700 text-white font-semibold px-6 py-2 rounded-full transition duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-opacity-50">
-                Select Year
-              </Button>
-            </DropdownTrigger>
-            <DropdownMenu 
-              aria-label="Select Year" 
-              onAction={(key) => handleYearChange(key as string)}
-              className="bg-white rounded-lg shadow-lg"
-            >
-              <DropdownItem key="list2425" className="hover:bg-sky-100 text-sky-800 py-2 px-4">2024 - 2025</DropdownItem>
-              <DropdownItem key="list2324" className="hover:bg-sky-100 text-sky-800 py-2 px-4">2023 - 2024</DropdownItem>
-              <DropdownItem key="list2223" className="hover:bg-sky-100 text-sky-800 py-2 px-4">2022 - 2023</DropdownItem>
-            </DropdownMenu>
-          </Dropdown>
-        </div>
-      </section>
+        <section className="relative mb-16">
+          <motion.h2
+            key={displayedYear}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.3 }}
+            className="text-4xl font-semibold text-sky-800 text-center mb-8"
+          >
+            {displayedYear}
+          </motion.h2>
+          <div className="absolute right-0 top-1/2 transform -translate-y-1/2">
+            <Dropdown>
+              <DropdownTrigger>
+                <Button className="bg-sky-600 hover:bg-sky-700 text-white font-semibold px-8 py-3 rounded-full transition duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-opacity-50 shadow-lg">
+                  Select Year
+                </Button>
+              </DropdownTrigger>
+              <DropdownMenu
+                aria-label="Select Year"
+                onAction={(key) => handleYearChange(key as string)}
+                className="bg-white rounded-lg shadow-lg border border-gray-100"
+              >
+                <DropdownItem key="list2425" className="hover:bg-sky-100 text-sky-800 py-3 px-6 text-lg">
+                  2024 - 2025
+                </DropdownItem>
+                <DropdownItem key="list2324" className="hover:bg-sky-100 text-sky-800 py-3 px-6 text-lg">
+                  2023 - 2024
+                </DropdownItem>
+                <DropdownItem key="list2223" className="hover:bg-sky-100 text-sky-800 py-3 px-6 text-lg">
+                  2022 - 2023
+                </DropdownItem>
+              </DropdownMenu>
+            </Dropdown>
+          </div>
+        </section>
 
-      <AnimatePresence mode="wait">
-        <motion.section 
-          key={displayedYear}
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: -20 }}
-          transition={{ duration: 0.3 }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-4" // Update 1: Increased gap and added padding
-        >
-          <CardComponent items={selectedYear} />
-        </motion.section>
-      </AnimatePresence>
-    </motion.div>
+        <AnimatePresence mode="wait">
+          <motion.section
+            key={displayedYear}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            transition={{ duration: 0.3 }}
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 p-6"
+          >
+            <CardComponent items={selectedYear} />
+          </motion.section>
+        </AnimatePresence>
+      </motion.div>
+    </>
   );
 }
-
-
-
-
-
-

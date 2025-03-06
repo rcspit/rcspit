@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import { Poppins } from 'next/font/google';
+import { Poppins, Splash } from 'next/font/google';
 import "./globals.css";
-
+import Navbar from "./landing-page/Navbar";
+import SplashScreen from "../components/SplashScreen";
+import Footer from "./landing-page/Footer";
 const poppins = Poppins({
   subsets: ['latin'],
   weight: ['300', '400', '500', '600', '700'],
@@ -17,8 +19,12 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
     <html lang="en" className={poppins.variable}>
       <body className="font-poppins">
+        
         <div className="min-h-screen bg-gradient-to-b from-sky-50 to-sky-300">
+          <SplashScreen />
+          <Navbar/>
           {children}
+          <Footer/>
         </div>
       </body>
     </html>

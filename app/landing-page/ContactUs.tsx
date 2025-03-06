@@ -1,48 +1,66 @@
-/* eslint-disable @next/next/no-img-element */
-"use client";
+"use client"
 
-import { Mail, MapPin, Phone } from 'lucide-react';
-import { useState } from 'react';
-import SectionWrapper from '../hoc/SectionWrapper';
+import type React from "react"
+
+import { Mail, MapPin, Phone } from "lucide-react"
+import { useState } from "react"
+import SectionWrapper from "../hoc/SectionWrapper"
+import { motion } from "framer-motion"
 
 const ContactPage = () => {
   const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    message: '',
-  });
+    name: "",
+    email: "",
+    message: "",
+  })
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
+    e.preventDefault()
     // Handle form submission logic here
-    console.log('Form submitted:', formData);
-  };
+    console.log("Form submitted:", formData)
+  }
+
+  // Animation variants
+  const fadeIn = {
+    hidden: { opacity: 0, y: 20 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: 0.6 },
+    },
+  }
 
   return (
-    <div className="relative min-h-[85vh] overflow-hidden">
-      {/* Animated background circles */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -left-20 top-20 w-72 h-72 bg-gradient-to-r to-blue-200 from-cyan-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
-        <div className="absolute -right-20 -bottom-20 w-72 h-72 bg-blue-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
-        <div className="absolute left-1/3 top-1/3 size-80 bg-blue-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
-      </div>
+    <div className="relative overflow-hidden bg-gradient-to-b from-white to-blue-50">
 
       {/* Content */}
-      <div className="relative z-10 flex flex-col items-center justify-center min-h-[80vh] px-4 sm:px-6 lg:px-36">
-        <h1 className="text-[56px] font-medium text-center text-gray-800 mb-16">Contact Us</h1>
-        
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+      <div className="relative z-10 flex flex-col items-center justify-center px-4 sm:px-6 lg:px-36 py-20">
+        <motion.h1
+          className="text-6xl md:text-7xl font-bold text-center text-gray-800 mb-16"
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+        >
+          Contact Us
+        </motion.h1>
+
+        <div className="max-w-7xl w-full mx-auto grid md:grid-cols-2 gap-16">
           {/* Contact Form */}
-          <div>
-            <form onSubmit={handleSubmit} className="space-y-6">
+          <motion.div
+            variants={fadeIn}
+            initial="hidden"
+            animate="visible"
+            className="bg-white p-8 rounded-3xl shadow-lg"
+          >
+            <form onSubmit={handleSubmit} className="space-y-8">
               <div>
                 <input
                   type="text"
                   name="name"
-                  placeholder="Name"
+                  placeholder="Your Name"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-blue-400 transition-colors"
+                  className="w-full px-6 py-4 rounded-xl border-2 border-gray-200 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-200 transition-all text-lg font-medium"
                   required
                 />
               </div>
@@ -50,68 +68,93 @@ const ContactPage = () => {
                 <input
                   type="email"
                   name="email"
-                  placeholder="Email"
+                  placeholder="Your Email"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-blue-400 transition-colors"
+                  className="w-full px-6 py-4 rounded-xl border-2 border-gray-200 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-200 transition-all text-lg font-medium"
                   required
                 />
               </div>
               <div>
                 <textarea
                   name="message"
-                  placeholder="Message"
+                  placeholder="Your Message"
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  rows={4}
-                  className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-blue-400 transition-colors resize-none"
+                  rows={5}
+                  className="w-full px-6 py-4 rounded-xl border-2 border-gray-200 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-200 transition-all text-lg font-medium resize-none"
                   required
                 ></textarea>
               </div>
-              <button
+              <motion.button
                 type="submit"
-                className="w-full py-4 px-6 rounded-full bg-gradient-to-r from-blue-700 to-blue-400 text-white font-medium hover:opacity-90 transition-opacity"
+                className="w-full py-5 px-8 rounded-xl bg-gradient-to-r from-blue-600 to-blue-400 text-white font-bold text-lg hover:from-blue-700 hover:to-blue-500 transition-all shadow-lg hover:shadow-xl"
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
               >
-                Send
-              </button>
+                Send Message
+              </motion.button>
             </form>
-          </div>
+          </motion.div>
 
           {/* Contact Information */}
-          <div className="space-y-6">
-            <div className="flex justify-start items-center">
-              <img src="../images/rc_logo_trans.png" alt="Rotaract Club Of SPIT" className="size-12 mr-2" />
-              <h2 className="text-2xl text-blue-400 font-medium">Rotaract Club Of SPIT</h2>
+          <motion.div
+            variants={fadeIn}
+            initial="hidden"
+            animate="visible"
+            transition={{ delay: 0.2 }}
+            className="space-y-10 flex flex-col justify-center"
+          >
+            <div className="flex items-center">
+              <motion.img
+                src="../images/rc_logo_trans.png?height=60&width=60"
+                alt="Rotaract Club Of SPIT"
+                className="h-16 w-16 mr-4"
+                whileHover={{ rotate: 10 }}
+                transition={{ duration: 0.3 }}
+              />
+              <h2 className="text-3xl text-blue-600 font-bold">Rotaract Club Of SPIT</h2>
             </div>
-            
-            <div className="space-y-6">
-              <div className="flex items-center">
-                <div className="text-2xl text-gray-800 mb-4 mx-4"><MapPin /></div>
-                <p className="text-gray-600 leading-relaxed">
-                  Bhavans Campus, Old D N Nagar, Munshi Nagar, Andheri West, Mumbai, Maharashtra 400058
-                </p>
-              </div>
-              
-              <div className="flex items-center ">
-                <div className="text-2xl text-gray-800 mx-4"><Phone /></div>
-                <p className="text-gray-600 leading-relaxed">
-                  9876543210
-                </p>
-              </div>
 
-              <div className="flex items-center ">
-                <div className="text-2xl text-gray-800 mx-4"><Mail /></div>
-                <p className="text-gray-600 leading-relaxed">
-                  rotaract@spit.ac.in
-                </p>
-              </div>
+            <div className="space-y-8 pl-2">
+              <motion.div className="flex items-start group" whileHover={{ x: 5 }} transition={{ duration: 0.3 }}>
+                <div className="p-4 bg-blue-100 rounded-2xl text-blue-600 mr-6 group-hover:bg-blue-200 transition-colors">
+                  <MapPin size={32} />
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-gray-800 mb-2">Our Location</h3>
+                  <p className="text-lg text-gray-600 leading-relaxed">
+                    Bhavans Campus, Old D N Nagar, Munshi Nagar, Andheri West, Mumbai, Maharashtra 400058
+                  </p>
+                </div>
+              </motion.div>
+
+              <motion.div className="flex items-start group" whileHover={{ x: 5 }} transition={{ duration: 0.3 }}>
+                <div className="p-4 bg-blue-100 rounded-2xl text-blue-600 mr-6 group-hover:bg-blue-200 transition-colors">
+                  <Phone size={32} />
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-gray-800 mb-2">Phone Number</h3>
+                  <p className="text-lg text-gray-600 leading-relaxed">9876543210</p>
+                </div>
+              </motion.div>
+
+              <motion.div className="flex items-start group" whileHover={{ x: 5 }} transition={{ duration: 0.3 }}>
+                <div className="p-4 bg-blue-100 rounded-2xl text-blue-600 mr-6 group-hover:bg-blue-200 transition-colors">
+                  <Mail size={32} />
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-gray-800 mb-2">Email Address</h3>
+                  <p className="text-lg text-gray-600 leading-relaxed">rotaract@spit.ac.in</p>
+                </div>
+              </motion.div>
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
     </div>
-  );
+  )
 }
 
-export default SectionWrapper(ContactPage, 'contact');
+export default SectionWrapper(ContactPage, "contact")
 

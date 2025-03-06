@@ -1,7 +1,10 @@
-"use client";
+"use client"
 
-import React from "react";
-import { motion } from "framer-motion";
+import type React from "react"
+
+import { useRef } from "react"
+import { motion, useInView, type Variants } from "framer-motion"
+import { AuroraBackground } from "@/components/ui/aurora-background"
 
 const impactData = [
   {
@@ -94,69 +97,223 @@ const impactData = [
         <path d="M3 4h8" />
       </svg>
     ),
-    title: "Community Partner",
+    title: "Community Partners",
     value: 25,
   },
-];
+]
 
 interface ImpactCardProps {
-  icon: React.ReactNode;
-  title: string;
-  value: number;
+  icon: React.ReactNode
+  title: string
+  value: number
+  index: number
 }
 
-const ImpactCard: React.FC<ImpactCardProps> = ({ icon, title, value }) => (
-  <div className="relative bg-white rounded-2xl shadow-lg p-8 text-center overflow-hidden transform transition-all duration-300 hover:scale-105 hover:shadow-xl">
-    <div className="absolute inset-0 bg-gradient-to-br from-blue-100 to-blue-200 opacity-0 transition-opacity duration-300 hover:opacity-100 z-0"></div>
-    <div className="relative z-10">
-      <div className="inline-block bg-blue-600 text-white text-4xl rounded-full p-4 mb-4">
-        {icon}
+const ImpactCard: React.FC<ImpactCardProps> = ({ icon, title, value, index }) => {
+  const cardRef = useRef<HTMLDivElement>(null)
+  const isInView = useInView(cardRef, { once: true, amount: 0.3 })
+
+  const iconVariants: Variants = {
+    hidden: { scale: 0, rotate: -30 },
+    visible: {
+      scale: 1,
+      rotate: 0,
+      transition: {
+        type: "spring",
+        stiffness: 200,
+        damping: 10,
+        delay: 0.1 + index * 0.1,
+      },
+    },
+  }
+
+  const numberVariants: Variants = {
+    hidden: { opacity: 0, y: 20 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: 0.6,
+        delay: 0.3 + index * 0.1,
+      },
+    },
+  }
+
+  const cardVariants: Variants = {
+    hidden: {
+      opacity: 0,
+      y: 50,
+      rotateX: 15,
+      rotateY: -15,
+    },
+    visible: {
+      opacity: 1,
+      y: 0,
+      rotateX: 0,
+      rotateY: 0,
+      transition: {
+        duration: 0.8,
+        delay: index * 0.1,
+        ease: [0.215, 0.61, 0.355, 1],
+      },
+    },
+  }
+
+  return (
+    <motion.div
+      ref={cardRef}
+      variants={cardVariants}
+      initial="hidden"
+      animate={isInView ? "visible" : "hidden"}
+      whileHover={{
+        y: -10,
+        boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.25)",
+        transition: { duration: 0.3 },
+      }}
+      className="group relative overflow-hidden rounded-2xl bg-white p-8 shadow-xl transition-all duration-300"
+    >
+      {/* Background gradient that animates on hover */}
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 to-cyan-50 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+
+      {/* Card content */}
+      <div className="relative z-10">
+        <motion.div
+          variants={iconVariants}
+          className="mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 p-4 text-white shadow-lg shadow-blue-200 transition-all duration-300 group-hover:shadow-blue-300"
+        >
+          {icon}
+        </motion.div>
+
+        <h3 className="mb-3 text-xl font-bold text-slate-800">{title}</h3>
+
+        <motion.div variants={numberVariants} className="relative">
+          <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-4xl font-bold text-transparent">
+            {isInView ? value.toLocaleString() : "0"}
+          </span>
+
+          {/* Animated underline */}
+          <motion.div
+            initial={{ width: 0 }}
+            animate={isInView ? { width: "100%" } : { width: 0 }}
+            transition={{ duration: 0.8, delay: 0.5 + index * 0.1 }}
+            className="mt-2 h-1 rounded-full bg-gradient-to-r from-blue-500 to-cyan-400"
+          ></motion.div>
+        </motion.div>
       </div>
-      <h3 className="text-xl text-blue-800 font-bold mb-2">{title}</h3>
-      <p className="text-3xl text-blue-900 font-bold">{value.toLocaleString()}</p>
-    </div>
-  </div>
-);
+
+      {/* Decorative corner accent */}
+      <div className="absolute -bottom-2 -right-2 h-16 w-16 rounded-full bg-gradient-to-br from-blue-100 to-cyan-100 opacity-50 blur-xl transition-all duration-300 group-hover:opacity-80"></div>
+    </motion.div>
+  )
+}
 
 export default function ImpactSection() {
+  const sectionRef = useRef<HTMLDivElement>(null)
+  const isInView = useInView(sectionRef, { once: true, amount: 0.1 })
+
+  const headingVariants: Variants = {
+    hidden: { opacity: 0, y: -20 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: 0.8, ease: "easeOut" },
+    },
+  }
+
+  const textVariants: Variants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: { duration: 0.8, delay: 0.3 },
+    },
+  }
+
+  const buttonVariants: Variants = {
+    hidden: { opacity: 0, scale: 0.8 },
+    visible: {
+      opacity: 1,
+      scale: 1,
+      transition: {
+        duration: 0.5,
+        delay: 0.5,
+        type: "spring",
+        stiffness: 200,
+      },
+    },
+  }
+
   return (
-    <section className="relative bg-gradient-to-br from-blue-600 to-blue-800 text-white py-20 overflow-hidden">
-      <div className="absolute top-0 left-0 w-96 h-96 bg-white rounded-full filter blur-3xl opacity-10 animate-float"></div>
-      <div className="absolute bottom-0 right-0 w-96 h-96 bg-blue-300 rounded-full filter blur-3xl opacity-10 animate-float animation-delay-3000"></div>
-      <div className="container mx-auto px-6 relative z-10">
-        <h2 className="text-4xl font-bold text-center mb-12 animate-fadeIn">Our Impact</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+    
+    <section
+      ref={sectionRef}
+      className="relative overflow-hidden bg-gradient-to-br from-blue-800 via-blue-700 to-blue-600 pt-12 lg:pt-16 lg:pb-8"
+    >
+      
+
+      <div className="container relative z-10 mx-auto px-6 lg:px-8">
+        <motion.h2
+          variants={headingVariants}
+          initial="hidden"
+          animate={isInView ? "visible" : "hidden"}
+          className="mb-16 text-center text-4xl font-bold text-white md:text-5xl"
+        >
+          Our{" "}
+          <span className="relative">
+            Impact
+            <motion.span
+              className="absolute -bottom-2 left-0 h-1 w-full bg-gradient-to-r from-cyan-400 to-blue-300"
+              initial={{ width: 0 }}
+              animate={isInView ? { width: "100%" } : { width: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+            ></motion.span>
+          </span>
+        </motion.h2>
+
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {impactData.map((item, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-            >
-              <ImpactCard {...item} />
-            </motion.div>
+            <ImpactCard key={index} {...item} index={index} />
           ))}
         </div>
-        <div className="text-center mt-16">
-          <h3 className="text-2xl font-semibold text-blue-100 mb-4">
-            Making a Difference in Our Community
-          </h3>
-          <p className="max-w-3xl mx-auto text-lg text-blue-50 leading-relaxed mb-8">
-            At Rotaract, we&apos;re committed to positive change. Through our
-            dedicated volunteers and impactful projects, we&apos;ve touched thousands
-            of lives, fostered community partnerships, and contributed countless
-            hours to make our world a better place. Join us in our mission to
-            serve, learn, and grow together.
-          </p>
-          <a
-            href="#join-us"
-            className="inline-block px-8 py-3 bg-white text-blue-600 font-bold rounded-full transition-all duration-300 hover:bg-blue-100 hover:scale-105"
+
+        <div className="mt-20 text-center">
+          <motion.h3
+            variants={headingVariants}
+            initial="hidden"
+            animate={isInView ? "visible" : "hidden"}
+            className="mb-6 text-2xl font-semibold text-blue-100"
           >
-            Get Involved
-          </a>
+            Making a Difference in Our Community
+          </motion.h3>
+
+          <motion.p
+            variants={textVariants}
+            initial="hidden"
+            animate={isInView ? "visible" : "hidden"}
+            className="mx-auto mb-10 max-w-3xl text-lg leading-relaxed text-blue-50"
+          >
+            At Rotaract, we&apos;re committed to positive change. Through our dedicated volunteers and impactful
+            projects, we&apos;ve touched thousands of lives, fostered community partnerships, and contributed countless
+            hours to make our world a better place. Join us in our mission to serve, learn, and grow together.
+          </motion.p>
+
+          <motion.div
+            variants={buttonVariants}
+            initial="hidden"
+            animate={isInView ? "visible" : "hidden"}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.98 }}
+          >
+            <a
+              href="#join-us"
+              className="group relative inline-flex items-center overflow-hidden rounded-full bg-white px-8 py-4 font-bold text-blue-600 shadow-lg transition-all duration-300 hover:shadow-blue-300/30 hover:shadow-xl"
+            >
+              <span className="relative z-10">Get Involved</span>
+              <span className="absolute bottom-0 left-0 h-full w-0 bg-gradient-to-r from-blue-600 to-cyan-500 transition-all duration-500 group-hover:w-full"></span>
+            </a>
+          </motion.div>
         </div>
       </div>
     </section>
-  );
+  )
 }
 

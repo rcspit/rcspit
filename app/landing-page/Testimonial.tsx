@@ -90,7 +90,7 @@ const Testimonials = () => {
 
   return (
     <div
-      className="relative my-8 flex flex-col gap-2 overflow-hidden px-4 py-16"
+      className="relative flex flex-col gap-2 overflow-hidden px-4 py-16"
       style={{
         backgroundImage: `linear-gradient(${lineColor} 1px, transparent 1px), linear-gradient(to right, ${lineColor} 1px, transparent 1px)`,
         backgroundSize: "80px 30px",
