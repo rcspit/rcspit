@@ -6,6 +6,7 @@ import { Mail, MapPin, Phone } from "lucide-react"
 import { useState } from "react"
 import SectionWrapper from "../hoc/SectionWrapper"
 import { motion } from "framer-motion"
+import { AuroraBackground } from "@/components/ui/aurora-background"
 
 const ContactPage = () => {
   const [formData, setFormData] = useState({
@@ -15,10 +16,27 @@ const ContactPage = () => {
   })
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault()
-    // Handle form submission logic here
-    console.log("Form submitted:", formData)
-  }
+    e.preventDefault();
+  
+    try {
+      const response = await fetch("/api/sendEmail", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+  
+      if (response.ok) {
+        alert("Message sent successfully!");
+        setFormData({ name: "", email: "", message: "" });
+      } else {
+        alert("Failed to send message. Try again later.");
+      }
+    } catch (error) {
+      console.error("Error submitting form:", error);
+      alert("Something went wrong.");
+    }
+  };
+  
 
   // Animation variants
   const fadeIn = {
@@ -31,12 +49,13 @@ const ContactPage = () => {
   }
 
   return (
-    <div className="relative overflow-hidden bg-gradient-to-b from-white to-blue-50">
+    <AuroraBackground>
+    <div id="contact" className="relative overflow-hidden ">
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center justify-center px-4 sm:px-6 lg:px-36 py-20">
         <motion.h1
-          className="text-6xl md:text-7xl font-bold text-center text-gray-800 mb-16"
+          className="text-5xl md:text-6xl font-bold text-center text-gray-800 mb-16"
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
@@ -44,7 +63,7 @@ const ContactPage = () => {
           Contact Us
         </motion.h1>
 
-        <div className="max-w-7xl w-full mx-auto grid md:grid-cols-2 gap-16">
+        <div className="max-w-6xl w-full mx-auto grid md:grid-cols-2 gap-16">
           {/* Contact Form */}
           <motion.div
             variants={fadeIn}
@@ -129,15 +148,7 @@ const ContactPage = () => {
                 </div>
               </motion.div>
 
-              <motion.div className="flex items-start group" whileHover={{ x: 5 }} transition={{ duration: 0.3 }}>
-                <div className="p-4 bg-blue-100 rounded-2xl text-blue-600 mr-6 group-hover:bg-blue-200 transition-colors">
-                  <Phone size={32} />
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-gray-800 mb-2">Phone Number</h3>
-                  <p className="text-lg text-gray-600 leading-relaxed">9876543210</p>
-                </div>
-              </motion.div>
+        
 
               <motion.div className="flex items-start group" whileHover={{ x: 5 }} transition={{ duration: 0.3 }}>
                 <div className="p-4 bg-blue-100 rounded-2xl text-blue-600 mr-6 group-hover:bg-blue-200 transition-colors">
@@ -153,6 +164,7 @@ const ContactPage = () => {
         </div>
       </div>
     </div>
+    </AuroraBackground>
   )
 }
 

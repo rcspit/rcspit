@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react"
 import { motion, useInView, useAnimation, type Variants } from "framer-motion"
 import CountUp from "react-countup"
+import { AuroraBackground } from "@/components/ui/aurora-background"
 
 const CounterSection = () => {
   const controls = useAnimation()
@@ -62,13 +63,14 @@ const CounterSection = () => {
   }
 
   return (
+    <AuroraBackground>
     <section ref={ref} className="relative overflow-hidden">
       {/* Background with gradient and animated particles */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-700 via-blue-600 to-cyan-500">
+      <div className="">
        
       </div>
 
-      <div className="relative z-10 mx-auto max-w-7xl px-6 py-12 text-white">
+      <div className="relative  px-6 py-12 text-black ">
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -91,7 +93,7 @@ const CounterSection = () => {
                     end={2012}
                     duration={3}
                     separator=","
-                    className="bg-gradient-to-r from-white to-blue-100 bg-clip-text text-transparent"
+                    className="bg-gradient-to-r from-white to-blue-100 bg-clip-text "
                   />
                 )}
               </motion.div>
@@ -119,7 +121,7 @@ const CounterSection = () => {
                   <motion.div
                     custom={i}
                     variants={lineVariants}
-                    className="mx-auto mt-1 h-px w-0 bg-gradient-to-r from-transparent via-blue-200 to-transparent"
+                    className=" mt-1 h-px  bg-gradient-to-r from-transparent via-blue-200 to-transparent"
                   ></motion.div>
                 </div>
               ))}
@@ -145,7 +147,7 @@ const CounterSection = () => {
                     end={10000}
                     duration={3}
                     separator=","
-                    className="bg-gradient-to-r from-white to-blue-100 bg-clip-text text-transparent"
+                    className="bg-gradient-to-r from-white to-blue-100 bg-clip-text"
                   />
                 )}
               </motion.div>
@@ -155,6 +157,7 @@ const CounterSection = () => {
         </motion.div>
       </div>
     </section>
+    </AuroraBackground>
   )
 }
 

@@ -5,7 +5,6 @@ import { useRef } from "react";
 import { useTheme } from "next-themes";
 import { useInView } from "framer-motion";
 import { Quote } from "lucide-react";
-
 import { cn } from "@/lib/utils";
 import SectionWrapper from "../hoc/SectionWrapper";
 
@@ -89,8 +88,9 @@ const Testimonials = () => {
   const lineColor = theme === "dark" ? "#ffffff12" : "#444cf710";
 
   return (
+    <div id="testimonials" className="bg-gradient-to-b from-sky-50 to-sky-300">
     <div
-      className="relative flex flex-col gap-2 overflow-hidden px-4 py-16"
+      className="relative flex flex-col gap-2 overflow-hidden px-4 py-16 "
       style={{
         backgroundImage: `linear-gradient(${lineColor} 1px, transparent 1px), linear-gradient(to right, ${lineColor} 1px, transparent 1px)`,
         backgroundSize: "80px 30px",
@@ -99,7 +99,7 @@ const Testimonials = () => {
       <div className="absolute inset-0 left-1/2 z-0 h-[200%] w-3/4 -translate-x-1/2 rounded-full bg-gradient-to-b from-background to-transparent mix-blend-screen blur-3xl dark:mix-blend-darken" />
       <img src="/images/bg-light.png" className="absolute z-0 top-48 right-0 transform -translate-x-1/2 -translate-y-1/2 size-48 opacity-65 hover:scale-75 transition ease-in-out duration-300 hover:rotate-45" />
       <img src="/images/bg.png" className="absolute z-0 -bottom-40 left-56 transform -translate-x-1/2 -translate-y-1/2 size-98 opacity-45 hover:scale-75 transition ease-in-out duration-300 hover:-rotate-45" />
-      <h3 className="mb-10 text-center text-3xl font-bold leading-none text-blue-500 text-foreground md:text-4xl lg:text-5xl">
+      <h3 className="mb-10 text-center text-3xl font-bold leading-none z-30 text-blue-500 text-foreground md:text-4xl lg:text-5xl">
         Wall <span className="italic">of</span> Love
       </h3>
       <div className="relative mx-auto flex max-w-4xl flex-wrap items-center justify-center gap-4">
@@ -115,6 +115,7 @@ const Testimonials = () => {
           />
         ))}
       </div>
+    </div>
     </div>
   );
 }

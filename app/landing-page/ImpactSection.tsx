@@ -170,39 +170,43 @@ const ImpactCard: React.FC<ImpactCardProps> = ({ icon, title, value, index }) =>
         boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.25)",
         transition: { duration: 0.3 },
       }}
-      className="group relative overflow-hidden rounded-2xl bg-white p-8 shadow-xl transition-all duration-300"
+      className="group relative overflow-hidden rounded-2xl bg-white/10 p-8 shadow-xl transition-all duration-300 backdrop-blur-sm bg-gradient-to-b from-sky-50 via-blue-200 to-sky-100"
     >
       {/* Background gradient that animates on hover */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 to-cyan-50 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-cyan-400/20 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
 
       {/* Card content */}
       <div className="relative z-10">
         <motion.div
           variants={iconVariants}
-          className="mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 p-4 text-white shadow-lg shadow-blue-200 transition-all duration-300 group-hover:shadow-blue-300"
+          className="mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-500 to-cyan-400 p-4 text-black shadow-lg shadow-blue-500/20 transition-all duration-300 group-hover:shadow-blue-500/30"
         >
           {icon}
         </motion.div>
 
-        <h3 className="mb-3 text-xl font-bold text-slate-800">{title}</h3>
+        <h3 className="mb-3 text-xl font-bold text-black">{title}</h3>
 
         <motion.div variants={numberVariants} className="relative">
-          <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-4xl font-bold text-transparent">
-            {isInView ? value.toLocaleString() : "0"}
-          </span>
+        <span className="relative text-4xl font-bold text-black">
+  <span className="absolute inset-0 bg-gradient-to-r from-cyan-200 to-white bg-clip-text text-transparent mix-blend-multiply">
+    {isInView ? value.toLocaleString() : "0"}
+  </span>
+  {isInView ? value.toLocaleString() : "0"}
+</span>
+
 
           {/* Animated underline */}
           <motion.div
             initial={{ width: 0 }}
             animate={isInView ? { width: "100%" } : { width: 0 }}
             transition={{ duration: 0.8, delay: 0.5 + index * 0.1 }}
-            className="mt-2 h-1 rounded-full bg-gradient-to-r from-blue-500 to-cyan-400"
+            className="mt-2 h-1 rounded-full bg-gradient-to-r from-cyan-400 to-blue-300"
           ></motion.div>
         </motion.div>
       </div>
 
       {/* Decorative corner accent */}
-      <div className="absolute -bottom-2 -right-2 h-16 w-16 rounded-full bg-gradient-to-br from-blue-100 to-cyan-100 opacity-50 blur-xl transition-all duration-300 group-hover:opacity-80"></div>
+      <div className="absolute -bottom-2 -right-2 h-16 w-16 rounded-full bg-gradient-to-br from-blue-300/50 to-cyan-300/50 opacity-50 blur-xl transition-all duration-300 group-hover:opacity-80"></div>
     </motion.div>
   )
 }
@@ -243,19 +247,18 @@ export default function ImpactSection() {
   }
 
   return (
-    
-    <section
-      ref={sectionRef}
-      className="relative overflow-hidden bg-gradient-to-br from-blue-800 via-blue-700 to-blue-600 pt-12 lg:pt-16 lg:pb-8"
-    >
-      
+    <AuroraBackground>
+    <section ref={sectionRef} className="relative text-black overflow-hidden pt-12 lg:pt-16 lg:pb-8 ">
+      <div className="absolute inset-0">
+        
+      </div>
 
       <div className="container relative z-10 mx-auto px-6 lg:px-8">
         <motion.h2
           variants={headingVariants}
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
-          className="mb-16 text-center text-4xl font-bold text-white md:text-5xl"
+          className="mb-16 text-center text-4xl font-bold text-black md:text-5xl"
         >
           Our{" "}
           <span className="relative">
@@ -280,7 +283,7 @@ export default function ImpactSection() {
             variants={headingVariants}
             initial="hidden"
             animate={isInView ? "visible" : "hidden"}
-            className="mb-6 text-2xl font-semibold text-blue-100"
+            className="mb-6 text-2xl font-semibold text-black"
           >
             Making a Difference in Our Community
           </motion.h3>
@@ -289,7 +292,7 @@ export default function ImpactSection() {
             variants={textVariants}
             initial="hidden"
             animate={isInView ? "visible" : "hidden"}
-            className="mx-auto mb-10 max-w-3xl text-lg leading-relaxed text-blue-50"
+            className="mx-auto mb-10 max-w-3xl text-lg leading-relaxed text-black"
           >
             At Rotaract, we&apos;re committed to positive change. Through our dedicated volunteers and impactful
             projects, we&apos;ve touched thousands of lives, fostered community partnerships, and contributed countless
@@ -314,6 +317,7 @@ export default function ImpactSection() {
         </div>
       </div>
     </section>
+    </AuroraBackground>
+
   )
 }
-

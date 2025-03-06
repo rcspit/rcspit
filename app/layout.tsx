@@ -20,7 +20,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
     <html lang="en" className={poppins.variable}>
       <body className="font-poppins">
         
-        <div className="min-h-screen bg-gradient-to-b from-sky-50 to-sky-300">
+        <div className="min-h-screen ">
           <SplashScreen />
           <Navbar/>
           {children}

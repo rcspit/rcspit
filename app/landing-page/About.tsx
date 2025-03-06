@@ -49,7 +49,7 @@ const About = () => {
 
   return (
     <AuroraBackground>
-    <section className=" overflow-hidden bg-gradient-to-br from-slate-50 to-blue-50 py-24 ">
+    <section id="about" className=" overflow-hidden bg-gradient-to-br from-slate-50 to-blue-50 py-24 ">
       {/* Background decorative elements */}
       
       <div ref={containerRef} className="container mx-auto px-6 lg:px-8">

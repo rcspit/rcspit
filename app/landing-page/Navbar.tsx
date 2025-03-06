@@ -96,7 +96,7 @@ export default function Navbar() {
           {/* Circular Navbar Container */}
           <motion.div
             className={`relative rounded-full shadow-lg flex items-center justify-between px-6 py-3 
-              ${hasScrolled ? "w-[95%] max-w-5xl" : "w-[98%] max-w-6xl"}
+              ${hasScrolled ? "w-[95%] max-w-4xl" : "w-[98%] max-w-5xl"}
               bg-white/90 backdrop-blur-md transition-all duration-300`}
             style={{
               background: "radial-gradient(circle at center, rgba(255,255,255,0.95) 30%, rgba(219,234,254,0.85) 100%)",

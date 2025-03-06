@@ -45,15 +45,21 @@ const ImageHeroSection = () => {
       <span
         key={index}
         className={
-          index === 0 ? "text-5xl md:text-7xl font-bold" : "text-xl md:text-2xl"
+          index === 0 ? "text-5xl md:text-6xl font-bold" : "text-xl md:text-2xl"
         }
       >
-        {line}
+        {line.split(" ").map((word, i) => (
+          <span
+            key={i}
+            className={word === "Rotaract" ? "text-blue-500" : "text-white"}
+          >
+            {word}{" "}
+          </span>
+        ))}
         {index < lines.length - 1 && <br />}
       </span>
     ));
   };
-
   return (
     <div className="relative w-full h-screen overflow-hidden">
       <div className="grid grid-cols-3 grid-rows-3 h-full gap-1">

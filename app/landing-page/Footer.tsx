@@ -107,7 +107,7 @@ const Footer: React.FC = () => {
                   href="mailto:rotaractspit2021@gmail.com"
                   className="text-blue-600 hover:text-blue-800 hover:underline transition-colors"
                 >
-                  rotaractspit2021@gmail.com
+                  rotaract@spit.ac.in
                 </a>
               </p>
             </address>
@@ -115,8 +115,8 @@ const Footer: React.FC = () => {
 
           {/* Newsletter */}
           <motion.div variants={itemVariants} className="space-y-6">
-            <h4 className="text-xl font-bold mb-6">Stay Updated</h4>
-            <p className="text-lg">Subscribe to our newsletter for the latest updates and events.</p>
+            <h4 className="text-xl font-bold mb-6">Join Us</h4>
+            <p className="text-lg">Drop your mail to become our member and contribute to our social cause events.</p>
             <div className="flex flex-col space-y-4">
               <input
                 type="email"

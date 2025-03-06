@@ -33,23 +33,24 @@ const executiveCore = [
         instagram: "#"
       }
     },
+    
+    {
+      name: "Dhruv Shah",
+      position: "Secretary, Finance Head",
+      department: "Executive",
+      image: "/images/dhruvshah.jpg",
+      funFact: "Can solve a Rubik's cube blindfolded 🧊",
+      socialLinks: {
+        linkedin: "#",
+        instagram: "#"
+      }
+    },
     { 
       name: "Aaron Mascarenhas", 
       position: "Vice President",
       department: "Executive",
       image: "/images/aaronmascarenhas.jpg",
       funFact: "Professional karaoke champion 🎤",
-      socialLinks: {
-        linkedin: "#",
-        instagram: "#"
-      }
-    },
-    {
-      name: "Dhruv Shah",
-      position: "Secretary, Finance Head",
-      department: "Executive",
-      image: "/images/dhruvshah.png",
-      funFact: "Can solve a Rubik's cube blindfolded 🧊",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
