@@ -27,7 +27,7 @@ const executiveCore = [
       position: "President",
       department: "Executive",
       image: "/images/jaishah.jpg",
-      funFact: "Makes the best coffee in town! ☕",
+      funFact: "Love to u ❤️",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -39,7 +39,7 @@ const executiveCore = [
       position: "Secretary, Finance Head",
       department: "Executive",
       image: "/images/dhruvshah.jpg",
-      funFact: "Can solve a Rubik's cube blindfolded 🧊",
+      funFact: "Bata bro sort karte hai 🤝",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -50,7 +50,7 @@ const executiveCore = [
       position: "Vice President",
       department: "Executive",
       image: "/images/aaronmascarenhas.jpg",
-      funFact: "Professional karaoke champion 🎤",
+      funFact: "Attachment Issues Expert 🧠",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -61,7 +61,7 @@ const executiveCore = [
       position: "Joint Secretary",
       department: "Executive",
       image: "/images/tanaykinariwala.jpg",
-      funFact: "Fluent in 5 languages 🗣️",
+      funFact: "Doesn't have autocorrect 🤷‍♂️",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -72,7 +72,7 @@ const executiveCore = [
       position: "Treasurer",
       department: "Executive",
       image: "/images/harshbhatt.jpg",
-      funFact: "Amateur astronomer, can name 50 constellations 🔭",
+      funFact: "How many chairs? 🪑",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -83,7 +83,7 @@ const executiveCore = [
       position: "Sergeant-At-Arms",
       department: "Executive",
       image: "/images/riatalsania.jpg",
-      funFact: "National level chess player ♟️",
+      funFact: "Sky full of stars 🌌",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -94,7 +94,7 @@ const executiveCore = [
       position: "HRD",
       department: "Executive",
       image: "/images/devikanikam.jpg",
-      funFact: "Certified yoga instructor 🧘‍♀️",
+      funFact: "999+ unread msgs 📥",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -108,18 +108,7 @@ const executiveCore = [
       position: "Digital Communication", 
       department: "Digital",
       image: "/images/viditrane.jpg",
-      funFact: "Developed a popular mobile app 📱",
-      socialLinks: {
-        linkedin: "#",
-        instagram: "#"
-      }
-    },
-    { 
-      name: "Vriddhi Vashi", 
-      position: "Digital Communication", 
-      department: "Digital",
-      image: "/images/vriddhivashi.jpg",
-      funFact: "Runs a tech blog with 10k followers 💻",
+      funFact: "Certified fumbler 🤹‍♂️",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -130,7 +119,7 @@ const executiveCore = [
       position: "Digital Communication", 
       department: "Digital",
       image: "/images/anushkakenia.jpg",
-      funFact: "Graphic design wizard 🎨",
+      funFact: "I'd explain, but nap first 😴",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -141,7 +130,7 @@ const executiveCore = [
       position: "Marketing Head", 
       department: "Marketing",
       image: "/images/rishisharma.jpg",
-      funFact: "Won a national level debate competition 🏆",
+      funFact: "Marketing karo paise nai hai 💸",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -152,7 +141,7 @@ const executiveCore = [
       position: "Marketing Head", 
       department: "Marketing",
       image: "/images/anjalibobade.jpg",
-      funFact: "Successful food blogger on the side 🍔",
+      funFact: "I don't trip I do random gravity checks 🌍",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -163,7 +152,7 @@ const executiveCore = [
       position: "Marketing Head", 
       department: "Marketing",
       image: "/images/vishalraina.jpg",
-      funFact: "Amateur stand-up comedian 🎭",
+      funFact: "Kash is king 👑",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -174,18 +163,7 @@ const executiveCore = [
       position: "Public Relations", 
       department: "PR",
       image: "/images/darshtulsiyan.jpg",
-      funFact: "Published author of a mystery novel 📚",
-      socialLinks: {
-        linkedin: "#",
-        instagram: "#"
-      }
-    },
-    { 
-      name: "Devanshi Gupta", 
-      position: "Public Relations", 
-      department: "PR",
-      image: "/images/devanshigupta.jpg",
-      funFact: "Trained classical dancer 💃",
+      funFact: "Professional Prompt Engineer 🧑🏻‍💻",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -196,18 +174,7 @@ const executiveCore = [
       position: "Public Relations", 
       department: "PR",
       image: "/images/vanshigathani.jpg",
-      funFact: "Hosts a popular local radio show 🎙️",
-      socialLinks: {
-        linkedin: "#",
-        instagram: "#"
-      }
-    },
-    { 
-      name: "Harsh Malpani", 
-      position: "Club Service", 
-      department: "Service",
-      image: "/images/harshmalpani.jpg",
-      funFact: "Volunteers at an animal shelter every weekend 🐾",
+      funFact: "Eyes always on the prize. All 4 of them 👀",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -218,7 +185,7 @@ const executiveCore = [
       position: "Club Service", 
       department: "Service",
       image: "/images/kshitijaggarwal.jpg",
-      funFact: "Organizes annual blood donation drives 🩸",
+      funFact: "Rizzed em now they're MIA 💔",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -229,40 +196,7 @@ const executiveCore = [
       position: "Professional Development", 
       department: "Development",
       image: "/images/mahirshah.jpg",
-      funFact: "Mentors underprivileged students in coding 👨‍💻",
-      socialLinks: {
-        linkedin: "#",
-        instagram: "#"
-      }
-    },
-    { 
-      name: "Aparna Jha", 
-      position: "Community Services", 
-      department: "Service",
-      image: "/images/aparnajha.jpg",
-      funFact: "Started a community garden project 🌱",
-      socialLinks: {
-        linkedin: "#",
-        instagram: "#"
-      }
-    },
-    { 
-      name: "Parth Palekar", 
-      position: "Community Services", 
-      department: "Service",
-      image: "/images/parthpalekar.jpg",
-      funFact: "Leads weekend literacy programs for adults 📖",
-      socialLinks: {
-        linkedin: "#",
-        instagram: "#"
-      }
-    },
-    { 
-      name: "Pushkar Mhatre", 
-      position: "International Services", 
-      department: "International",
-      image: "/images/pushhkarmhatre.jpg",
-      funFact: "Polyglot, speaks 7 languages fluently 🌍",
+      funFact: "PD in Mumbai 🌆",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -273,7 +207,18 @@ const executiveCore = [
       position: "International Services", 
       department: "International",
       image: "/images/hetanshishah.jpg",
-      funFact: "Organized a successful cultural exchange program 🤝",
+      funFact: "I (over)think then I forget 🤯",
+      socialLinks: {
+        linkedin: "#",
+        instagram: "#"
+      }
+    },
+    { 
+      name: "Pushkar Mhatre", 
+      position: "International Services", 
+      department: "International",
+      image: "/images/pushhkarmhatre.jpg",
+      funFact: "Menace 😈",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -284,7 +229,7 @@ const executiveCore = [
       position: "Social Media Manager", 
       department: "Digital",
       image: "/images/sakshijadhav.jpg",
-      funFact: "TikTok influencer with over 100k followers 📱",
+      funFact: "Knows insta algorithm but not DSA 📊",
       socialLinks: {
         linkedin: "#",
         instagram: "#"
@@ -295,7 +240,29 @@ const executiveCore = [
       position: "Sports Director", 
       department: "Sports",
       image: "/images/heergandhi.jpg",
-      funFact: "State-level table tennis champion 🏓",
+      funFact: "Only believe in Jassi bhai 🙏",
+      socialLinks: {
+        linkedin: "#",
+        instagram: "#"
+      }
+    },
+    { 
+      name: "Parth Palekar", 
+      position: "Community Services", 
+      department: "Service",
+      image: "/images/parthpalekar.jpg",
+      funFact: "Figuring it out 🧩",
+      socialLinks: {
+        linkedin: "#",
+        instagram: "#"
+      }
+    },
+    { 
+      name: "Arjun", 
+      position: "Community Services", 
+      department: "Service",
+      image: "/images/arjun.jpg",
+      funFact: "BD in Manali 🏔️",
       socialLinks: {
         linkedin: "#",
         instagram: "#"

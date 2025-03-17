@@ -32,7 +32,7 @@ const impactData = [
       </svg>
     ),
     title: "Projects Completed",
-    value: 50,
+    value: 15,
   },
   {
     icon: (
@@ -53,7 +53,7 @@ const impactData = [
       </svg>
     ),
     title: "Lives Impacted",
-    value: 10000,
+    value: 1000,
   },
   {
     icon: (

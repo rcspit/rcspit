@@ -53,7 +53,19 @@ const config: Config = {
   				'3': 'hsl(var(--chart-3))',
   				'4': 'hsl(var(--chart-4))',
   				'5': 'hsl(var(--chart-5))'
-  			},
+				},
+				brown: {
+          50: "#efebe9",
+          100: "#d7ccc8",
+          200: "#bcaaa4",
+          300: "#a1887f",
+          400: "#8d6e63",
+          500: "#795548",
+          600: "#6d4c41",
+          700: "#5d4037",
+          800: "#4e342e",
+          900: "#3e2723",
+        },
   			sidebar: {
   				DEFAULT: 'hsl(var(--sidebar-background))',
   				foreground: 'hsl(var(--sidebar-foreground))',
