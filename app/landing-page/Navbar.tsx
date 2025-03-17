@@ -170,7 +170,8 @@ export default function Navbar() {
                       }`}
                     />
                     <span
-                      className={`relative z-10 text-[14px] ${
+                      className={`relative z-10
+                        ${hasScrolled ? "text-[12px]" : "w-[100%] text-[14px]"}  ${
                         activeItem === item.href ? "text-blue-600" : "text-gray-700 group-hover:text-blue-600"
                       }`}
                     >

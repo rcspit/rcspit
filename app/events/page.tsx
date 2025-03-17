@@ -294,11 +294,11 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
       {/* Month indicator */}
      
 
-<div className="container mx-auto px-4 h-full flex flex-col md:flex-row items-center justify-center gap-8 py-12"> // Reduced gap and padding
+<div className="container mx-auto px-4 h-full flex flex-col md:flex-row items-center justify-center gap-8 py-12"> 
         {/* Image */}
         <motion.div
           className={cn(
-            "w-full md:w-1/2 flex justify-center items-center order-1",
+            "w-full md:w-2/5 flex justify-center items-center order-1",
             isEven ? "md:order-1" : "md:order-2",
           )}
           style={{ x: isEven ? imageX : contentX }}
@@ -319,7 +319,7 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
           style={{ x: isEven ? contentX : imageX }}
         >
           <div className="space-y-6">
-            <h2 className="text-3xl md:text-4xl font-bold leading-tight"> {event.title}</h2>
+            <h2 className="text-2xl md:text-3xl font-bold leading-tight"> {event.title}</h2>
 
             <p className={cn("text-lg md:text-xl", textColor)}>{event.description}</p>
 

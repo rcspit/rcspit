@@ -15,6 +15,7 @@ import {
 import TextMosaicAnimation from "./PuzzleAnimation"
 import { AuroraBackground } from "@/components/ui/aurora-background"
 import Footer from "../landing-page/Footer"
+import Image from "next/image"
 
 // Department colors - more vibrant
 
@@ -327,17 +328,17 @@ const executiveCore = [
             </motion.div>
   
             {/* Executive Core */}
-            <section className="mb-24 px-24">
+            <section className="mb-16 px-16">
               <motion.h2 
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
-                className="text-6xl font-bold text-center pb-10 mb-12 bg-clip-text underline text-transparent bg-gradient-to-r from-blue-800 to-blue-300"
+                className="text-5xl font-bold text-center pb-10 mb-12 bg-clip-text underline text-transparent bg-gradient-to-r from-blue-800 to-blue-300"
               >
                 Executive Core
               </motion.h2>
               <div className="flex justify-center items-center">
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-14">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
                   {executiveCore.map((member) => (
                     <motion.div
                       key={member.name}
@@ -351,11 +352,13 @@ const executiveCore = [
                       {/* Main card */}
                       <div className="relative bg-white rounded-none overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl border border-gray-200">
                         <div className="aspect-square relative">
-                          <img
-                            src={member.image}
-                            alt={member.name}
-                            className="w-full h-full object-cover"
-                          />
+                          <Image
+  src={member.image}
+  alt={member.name}
+  width={380}
+  height={380}
+  className="w-full h-full object-cover"
+/>
                           <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                           <div className="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-6 group-hover:translate-y-0 transition-transform duration-300">
                             <p className="text-2xl font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
@@ -389,26 +392,26 @@ const executiveCore = [
             </section>
   
             {/* Board of Directors */}
-            <section className="space-y-12 px-24">
+            <section className="space-y-12 px-18">
               <motion.h2 
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                className="text-6xl font-bold text-center mb-12 bg-clip-text underline  text-transparent bg-gradient-to-r from-blue-800 to-blue-300"
+                className="text-5xl font-bold text-center mb-12 bg-clip-text underline  text-transparent bg-gradient-to-r from-blue-800 to-blue-300"
                 >
                 Board of Directors
               </motion.h2>
       
               <div className="flex justify-end mb-12">
               <Select onValueChange={setFilter}>
-                <SelectTrigger className="w-[280px] bg-gradient-to-r from-blue-500 to-blue-600 text-white hover:from-blue-600 hover:to-blue-700 text-lg py-6 rounded-md border-0">
+                <SelectTrigger className="w-[200px] bg-gradient-to-r from-blue-500 to-blue-600 text-white hover:from-blue-600 hover:to-blue-700 text-lg py-6 rounded-md border-0">
                   <SelectValue placeholder="Filter by Department" />
                 </SelectTrigger>
                 <SelectContent className="bg-white text-gray-800 text-lg rounded-md border border-blue-100">
-                  <SelectItem value="All" className="py-3">
+                  <SelectItem value="All" className="py-2">
                     All Departments
                   </SelectItem>
                   {Object.keys(directorsByDept).map((dept) => (
-                    <SelectItem key={dept} value={dept} className="py-3">
+                    <SelectItem key={dept} value={dept} className="py-2">
                       {dept}
                     </SelectItem>
                   ))}
@@ -423,7 +426,7 @@ const executiveCore = [
                     key={department}
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
-                    className="mb-16"
+                    className="mb-10"
                   >
                     <div className="flex items-center gap-4 mb-8">
                       <Sparkles className="w-6 h-6 text-blue-400" />
@@ -460,11 +463,13 @@ const executiveCore = [
                           {/* Main card */}
                           <div className="relative bg-white rounded-none overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl border border-gray-200">
                             <div className="aspect-square relative">
-                              <img
-                                src={member.image}
-                                alt={member.name}
-                                className="w-full h-full object-cover"
-                              />
+                              <Image
+  src={member.image}
+  alt={member.name}
+  width={380}
+  height={380}
+  className="w-full h-full object-cover"
+/>
                               <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                               <div className="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-6 group-hover:translate-y-0 transition-transform duration-300">
                                 <p className="text-xl font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
