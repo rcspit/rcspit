@@ -191,7 +191,7 @@ export default function Navbar() {
                     />
 
                     {/* Active indicator - Circular outline */}
-                    {activeItem === item.href && (
+                    {/* {activeItem === item.href && (
                       <motion.div
                         layoutId="activeIndicator"
                         className="absolute inset-0 -z-0"
@@ -210,7 +210,7 @@ export default function Navbar() {
 </svg>
 
                       </motion.div>
-                    )}
+                    )} */}
                   </Link>
                 </motion.div>
               ))}
