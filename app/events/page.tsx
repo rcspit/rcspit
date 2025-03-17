@@ -208,7 +208,7 @@ function HeroSection() {
 
       <motion.div className="relative z-10 text-center px-4 max-w-4xl" style={{ opacity }}>
         <motion.h1
-          className="text-6xl md:text-8xl font-bold text-white mb-6"
+          className="text-4xl md:text-5xl font-bold text-white mb-6"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
@@ -217,7 +217,7 @@ function HeroSection() {
         </motion.h1>
 
         <motion.p
-          className="text-2xl md:text-3xl text-white/90 mb-8"
+          className="text-xl md:text-2xl text-white/90 mb-8"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2 }}
@@ -294,7 +294,7 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
       {/* Month indicator */}
      
 
-      <div className="container mx-auto px-4 h-full flex flex-col md:flex-row items-center justify-center gap-16 py-16">
+<div className="container mx-auto px-4 h-full flex flex-col md:flex-row items-center justify-center gap-8 py-12"> // Reduced gap and padding
         {/* Image */}
         <motion.div
           className={cn(
@@ -303,7 +303,7 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
           )}
           style={{ x: isEven ? imageX : contentX }}
         >
-          <div className="relative w-full max-w-2xl aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+<div className="relative w-full max-w-xl aspect-[4/3] rounded-xl overflow-hidden shadow-xl"> // Reduced from max-w-2xl
             <Image src={event.image || "/placeholder.svg"} alt={event.title} fill className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
           </div>
@@ -319,22 +319,22 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
           style={{ x: isEven ? contentX : imageX }}
         >
           <div className="space-y-6">
-            <h2 className="text-4xl md:text-6xl font-bold leading-tight">{event.title}</h2>
+            <h2 className="text-3xl md:text-4xl font-bold leading-tight"> {event.title}</h2>
 
-            <p className={cn("text-xl md:text-2xl", textColor)}>{event.description}</p>
+            <p className={cn("text-lg md:text-xl", textColor)}>{event.description}</p>
 
             <div className="space-y-4 pt-2">
               <div className="flex items-center">
-                <Calendar className="h-6 w-6 mr-3" />
-                <span className="text-2xl font-semibold">{event.date}</span>
+                <Calendar className="h-4 w-4 mr-3" />
+                <span className="text-xl font-semibold">{event.date}</span>
               </div>
               <div className="flex items-center">
-                <Clock className="h-6 w-6 mr-3" />
-                <span className="text-2xl font-semibold">{event.time}</span>
+                <Clock className="h-4 w-4 mr-3" />
+                <span className="text-xl font-semibold">{event.time}</span>
               </div>
               <div className="flex items-center">
-                <MapPin className="h-6 w-6 mr-3" />
-                <span className="text-2xl font-semibold">{event.location}</span>
+                <MapPin className="h-4 w-4 mr-3" />
+                <span className="text-xl font-semibold">{event.location}</span>
               </div>
             </div>
             </div>
@@ -343,7 +343,7 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
   className="absolute bottom-10 right-10 opacity-50 pointer-events-none"
   style={{ x: monthX }}
 >
-  <span className="text-[50px] md:text-[100px] font-bold text-blue-900">
+  <span className="text-[30px] md:text-[60px] font-bold text-blue-900">
     {event.month}
   </span>
 </motion.div>
