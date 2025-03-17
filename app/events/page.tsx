@@ -298,7 +298,7 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
         {/* Image */}
         <motion.div
           className={cn(
-            "w-full md:w-2/5 flex justify-center items-center order-1",
+            "w-full md:w-1/5 flex justify-center items-center order-1",
             isEven ? "md:order-1" : "md:order-2",
           )}
           style={{ x: isEven ? imageX : contentX }}
@@ -319,22 +319,22 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
           style={{ x: isEven ? contentX : imageX }}
         >
           <div className="space-y-6">
-            <h2 className="text-2xl md:text-3xl font-bold leading-tight"> {event.title}</h2>
+            <h2 className="text-xl md:text-2xl font-bold leading-tight"> {event.title}</h2>
 
-            <p className={cn("text-lg md:text-xl", textColor)}>{event.description}</p>
+            <p className={cn("text-md md:text-lg", textColor)}>{event.description}</p>
 
             <div className="space-y-4 pt-2">
               <div className="flex items-center">
                 <Calendar className="h-4 w-4 mr-3" />
-                <span className="text-xl font-semibold">{event.date}</span>
+                <span className="text-lg font-semibold">{event.date}</span>
               </div>
               <div className="flex items-center">
                 <Clock className="h-4 w-4 mr-3" />
-                <span className="text-xl font-semibold">{event.time}</span>
+                <span className="text-lg font-semibold">{event.time}</span>
               </div>
               <div className="flex items-center">
                 <MapPin className="h-4 w-4 mr-3" />
-                <span className="text-xl font-semibold">{event.location}</span>
+                <span className="text-lg font-semibold">{event.location}</span>
               </div>
             </div>
             </div>
