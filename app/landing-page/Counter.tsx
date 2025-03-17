@@ -106,7 +106,7 @@ const CounterSection = () => {
             variants={quoteVariants}
             className="flex flex-col items-center justify-center space-y-6 rounded-2xl bg-white/10 p-8 backdrop-blur-sm"
           >
-            <div className="space-y-2 text-center">
+            <div className="space-y-2 text-xl' text-center">
               {[
                 "The best way to",
                 "find yourself is",
@@ -115,7 +115,7 @@ const CounterSection = () => {
                 "Love is Service",
               ].map((line, i) => (
                 <div key={i} className="overflow-hidden">
-                  <motion.p custom={i} variants={itemVariants} className="text-lg font-light italic leading-relaxed">
+                  <motion.p custom={i} variants={itemVariants} className="text-xl font-light italic leading-relaxed">
                     {line}
                   </motion.p>
                   <motion.div

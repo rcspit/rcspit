@@ -74,7 +74,7 @@ const About = () => {
               <motion.p 
                 custom={2} 
                 variants={textVariants}
-                className="text-lg leading-relaxed text-slate-600"
+                className="text-xl leading-relaxed text-slate-600"
               >
                 Rotaract club of S.P.I.T. is an institution-based Rotaract club
                 belonging to Rotaract district 3141. It is sponsored by the Rotary

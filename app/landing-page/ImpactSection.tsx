@@ -292,7 +292,7 @@ export default function ImpactSection() {
             variants={textVariants}
             initial="hidden"
             animate={isInView ? "visible" : "hidden"}
-            className="mx-auto mb-10 max-w-3xl text-lg leading-relaxed text-black"
+            className="mx-auto mb-10 max-w-3xl text-xl leading-relaxed text-black"
           >
             At Rotaract, we&apos;re committed to positive change. Through our dedicated volunteers and impactful
             projects, we&apos;ve touched thousands of lives, fostered community partnerships, and contributed countless
@@ -310,7 +310,7 @@ export default function ImpactSection() {
               href="#join-us"
               className="group relative inline-flex items-center overflow-hidden rounded-full bg-white px-8 py-4 font-bold text-blue-600 shadow-lg transition-all duration-300 hover:shadow-blue-300/30 hover:shadow-xl"
             >
-              <span className="relative z-10">Get Involved</span>
+              <span className="text-lg relative z-10">Get Involved</span>
               <span className="absolute bottom-0 left-0 h-full w-0 bg-gradient-to-r from-blue-600 to-cyan-500 transition-all duration-500 group-hover:w-full"></span>
             </a>
           </motion.div>

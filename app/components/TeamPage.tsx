@@ -358,7 +358,7 @@ const executiveCore = [
                           />
                           <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                           <div className="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-6 group-hover:translate-y-0 transition-transform duration-300">
-                            <p className="text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <p className="text-2xl font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                               {member.funFact}
                             </p>
                             <div className="flex gap-3 mt-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
@@ -366,13 +366,13 @@ const executiveCore = [
                                 href={member.socialLinks.instagram}
                                 className="p-2 bg-white/20 rounded-none hover:bg-white/30"
                               >
-                                <FaInstagram className="w-4 h-4" />
+                                <FaInstagram className="w-6 h-6" />
                               </a>
                               <a
                                 href={member.socialLinks.linkedin}
                                 className="p-2 bg-white/20 rounded-none hover:bg-white/30"
                               >
-                                <FaLinkedin className="w-4 h-4" />
+                                <FaLinkedin className="w-6 h-6" />
                               </a>
                             </div>
                           </div>
@@ -467,15 +467,15 @@ const executiveCore = [
                               />
                               <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                               <div className="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-6 group-hover:translate-y-0 transition-transform duration-300">
-                                <p className="text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                <p className="text-xl font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                                   {member.funFact}
                                 </p>
                                 <div className="flex gap-3 mt-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                                   <a href={member.socialLinks.instagram} className="p-2 bg-white/20 rounded-none hover:bg-white/30">
-                                    <FaInstagram className="w-4 h-4"/>
+                                    <FaInstagram className="w-5 h-5"/>
                                   </a>
                                   <a href={member.socialLinks.linkedin} className="p-2 bg-white/20 rounded-none hover:bg-white/30">
-                                    <FaLinkedin className="w-4 h-4" />
+                                    <FaLinkedin className="w-5 h-5" />
                                   </a>
                                 </div>
                               </div>

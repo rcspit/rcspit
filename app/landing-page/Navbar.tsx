@@ -95,8 +95,8 @@ export default function Navbar() {
         <div className="container mx-auto px-4 flex justify-center">
           {/* Circular Navbar Container */}
           <motion.div
-            className={`relative rounded-full shadow-lg flex items-center justify-between px-6 py-3 
-              ${hasScrolled ? "w-[95%] max-w-4xl" : "w-[98%] max-w-5xl"}
+            className={`relative rounded-full shadow-lg flex items-center justify-between px-8 py-3 
+              ${hasScrolled ? "w-[100%] max-w-6xl" : "w-[100%] max-w-7xl"}
               bg-white/90 backdrop-blur-md transition-all duration-300`}
             style={{
               background: "radial-gradient(circle at center, rgba(255,255,255,0.95) 30%, rgba(219,234,254,0.85) 100%)",
@@ -114,7 +114,7 @@ export default function Navbar() {
                 style={{ scale: logoScale }}
                 whileHover={{ rotate: 360, scale: 1.1 }}
                 transition={{ duration: 0.6 }}
-                className="relative h-10 w-10 md:h-16 md:w-16 overflow-visible"
+                className="relative h-10 w-10 md:h-20 md:w-20 overflow-visible"
               >
                 <img src="../images/rc_logo_trans.png" alt="Rotaract Logo" className="h-full w-full object-contain" />
                 <motion.div
@@ -137,7 +137,7 @@ export default function Navbar() {
                 initial={{ opacity: 0, x: -10 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
-                className={`text-xl font-bold hidden sm:inline-block ${
+                className={`text-2xl font-bold hidden sm:inline-block ${
                   hasScrolled ? "text-gray-800" : "text-gray-800"
                 }`}
               >
@@ -161,7 +161,7 @@ export default function Navbar() {
                 >
                   <Link
                     href={item.href}
-                    className="relative group flex items-center px-3 py-2 text-md font-bold transition-colors rounded-full"
+                    className="relative group flex items-center px-3 py-2 text-lg font-bold transition-colors rounded-full"
                     onClick={() => handleNavClick(item.href)}
                   >
                     <item.icon
@@ -170,7 +170,7 @@ export default function Navbar() {
                       }`}
                     />
                     <span
-                      className={`relative z-10 text-[16px] ${
+                      className={`relative z-10 text-[21px] ${
                         activeItem === item.href ? "text-blue-600" : "text-gray-700 group-hover:text-blue-600"
                       }`}
                     >
@@ -198,7 +198,7 @@ export default function Navbar() {
                         animate={{ opacity: 1 }}
                         transition={{ duration: 0.3 }}
                       >
-                        <svg className="w-full h-full absolute inset-0" viewBox="0 0 100 36" preserveAspectRatio="none">
+                        <svg className="w-full h-full absolute inset-0" viewBox="1 1 99 36" preserveAspectRatio="none">
   <path
     d="M5,20 A15,15 0 0,1 20,5 H80 A15,15 0 0,1 95,20 A15,15 0 0,1 80,35 H20 A15,15 0 0,1 5,20"
     fill="none"
