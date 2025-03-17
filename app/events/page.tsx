@@ -298,12 +298,12 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
         {/* Image */}
         <motion.div
           className={cn(
-            "w-full md:w-1/5 flex justify-center items-center order-1",
+            "w-full md:w-1/3 flex justify-center items-center order-1",
             isEven ? "md:order-1" : "md:order-2",
           )}
           style={{ x: isEven ? imageX : contentX }}
         >
-<div className="relative w-full max-w-xl aspect-[4/3] rounded-xl overflow-hidden shadow-xl"> // Reduced from max-w-2xl
+<div className="relative w-full max-w-xl aspect-[4/3] rounded-xl overflow-hidden shadow-xl"> 
             <Image src={event.image || "/placeholder.svg"} alt={event.title} fill className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
           </div>
