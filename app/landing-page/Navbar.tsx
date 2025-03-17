@@ -95,8 +95,8 @@ export default function Navbar() {
         <div className="container mx-auto px-4 flex justify-center">
           {/* Circular Navbar Container */}
           <motion.div
-            className={`relative rounded-full shadow-lg flex items-center justify-between px-8 py-3 
-              ${hasScrolled ? "w-[100%] max-w-6xl" : "w-[100%] max-w-7xl"}
+            className={`relative rounded-full shadow-lg flex items-center justify-between px-4 py-1
+              ${hasScrolled ? "w-[100%] max-w-3xl" : "w-[100%] max-w-4xl"}
               bg-white/90 backdrop-blur-md transition-all duration-300`}
             style={{
               background: "radial-gradient(circle at center, rgba(255,255,255,0.95) 30%, rgba(219,234,254,0.85) 100%)",
@@ -114,7 +114,7 @@ export default function Navbar() {
                 style={{ scale: logoScale }}
                 whileHover={{ rotate: 360, scale: 1.1 }}
                 transition={{ duration: 0.6 }}
-                className="relative h-10 w-10 md:h-20 md:w-20 overflow-visible"
+                className="relative h-10 w-10 md:h-16 md:w-16 overflow-visible"
               >
                 <img src="../images/rc_logo_trans.png" alt="Rotaract Logo" className="h-full w-full object-contain" />
                 <motion.div
@@ -137,7 +137,7 @@ export default function Navbar() {
                 initial={{ opacity: 0, x: -10 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
-                className={`text-2xl font-bold hidden sm:inline-block ${
+                className={`text-lg font-bold hidden sm:inline-block ${
                   hasScrolled ? "text-gray-800" : "text-gray-800"
                 }`}
               >
@@ -265,7 +265,7 @@ export default function Navbar() {
                 >
                   <Link
                     href={item.href}
-                    className={`relative flex items-center px-4 py-3 text-lg font-bold rounded-lg transition-colors ${
+                    className={`relative flex items-center px-4 py-3 text-md font-bold rounded-lg transition-colors ${
                       activeItem === item.href
                         ? "bg-blue-50 text-blue-600"
                         : "text-gray-700 hover:bg-gray-50 hover:text-blue-600"
