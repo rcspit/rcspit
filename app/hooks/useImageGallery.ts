@@ -4,9 +4,39 @@ export const useImageGallery = (totalImages: number, displayedImages: number) =>
   const [images, setImages] = useState<string[]>([])
   const [randomIndex, setRandomIndex] = useState(0)
 
+  const eventImages = [
+    '/event-trek.jpg',
+    '/event-art.jpg',
+    '/event-aiml.jpg',
+    '/event-beach.jpg',
+    '/event-dayout.jpg', 
+    '/event-hack.jpg',
+    '/event-movie.jpg',
+    '/event-mun.jpg',
+    '/event-pad.jpg',
+    '/event-prom.jpg',
+    '/event-tribute.jpg',
+    '/event-tribute1.jpg',
+    '/event-tribute2.jpg',
+    '/event-umeed.jpg',
+    '/event-trek.jpg',
+    '/event-art.jpg',
+    '/event-aiml.jpg',
+    '/event-beach.jpg',
+    '/event-dayout.jpg', 
+    '/event-hack.jpg',
+    '/event-movie.jpg',
+    '/event-mun.jpg',
+    '/event-pad.jpg',
+    '/event-prom.jpg',
+    '/event-tribute.jpg',
+    '/event-tribute1.jpg',
+    '/event-tribute2.jpg',
+    '/event-umeed.jpg',
+  ]
+
   useEffect(() => {
-    // Simulate loading images from the public folder
-    setImages(Array.from({ length: totalImages }, (_, i) => `/image${i + 1}.jpg`))
+    setImages(eventImages.slice(0, totalImages))
   }, [totalImages])
 
   useEffect(() => {

@@ -137,8 +137,8 @@ export default function Navbar() {
                 initial={{ opacity: 0, x: -10 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
-                className={`text-lg font-bold hidden sm:inline-block ${
-                  hasScrolled ? "text-gray-800" : "text-gray-800"
+                className={` font-bold hidden sm:inline-block ${
+                  hasScrolled ? "text-md text-gray-800" : "text-lg text-gray-800"
                 }`}
               >
                 <span className="text-blue-600">Rotaract</span> Club of SPIT
@@ -161,7 +161,7 @@ export default function Navbar() {
                 >
                   <Link
                     href={item.href}
-                    className="relative group flex items-center px-3 py-2 text-lg font-bold transition-colors rounded-full"
+                    className="relative group flex items-center px-3 py-2 text-md font-bold transition-colors rounded-full"
                     onClick={() => handleNavClick(item.href)}
                   >
                     <item.icon
@@ -171,7 +171,7 @@ export default function Navbar() {
                     />
                     <span
                       className={`relative z-10
-                        ${hasScrolled ? "text-[12px]" : "w-[100%] text-[14px]"}  ${
+                        ${hasScrolled ? "text-[10px]" : "w-[100%] text-[13px]"}  ${
                         activeItem === item.href ? "text-blue-600" : "text-gray-700 group-hover:text-blue-600"
                       }`}
                     >

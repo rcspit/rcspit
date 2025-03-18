@@ -45,7 +45,7 @@ const ImageHeroSection = () => {
       <span
         key={index}
         className={
-          index === 0 ? "text-6xl md:text-7xl font-bold" : "text-2xl md:text-3xl"
+          index === 0 ? "text-5xl md:text-6xl font-bold" : "text-2xl md:text-3xl"
         }
       >
         {line.split(" ").map((word, i) => (
