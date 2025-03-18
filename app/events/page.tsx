@@ -187,7 +187,7 @@ function HeroSection() {
     <div ref={ref} className="relative h-screen flex items-center justify-center overflow-hidden">
       <motion.div className="absolute inset-0 z-0" style={{ y, scale }}>
         <Image
-          src="/event-hack.jpg?height=1080&width=1920"
+          src="/event-mun.jpg?height=1080&width=1920"
           alt="Rotaract Events"
           fill
           className="object-cover brightness-[0.4]"
