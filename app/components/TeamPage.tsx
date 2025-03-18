@@ -27,7 +27,7 @@ const executiveCore = [
       name: "Jai Shah", 
       position: "President",
       department: "Executive",
-      image: "/jaishah.jpg",
+      image: "/jaishah-min.jpg",
       funFact: "Love to u ❤️",
       socialLinks: {
         linkedin: "#",
@@ -83,7 +83,7 @@ const executiveCore = [
       name: "Ria Talsania",
       position: "Sergeant-At-Arms",
       department: "Executive",
-      image: "/riatalsania.jpg",
+      image: "/riatalsania-min.jpg",
       funFact: "Sky full of stars 🌌",
       socialLinks: {
         linkedin: "#",
@@ -108,7 +108,7 @@ const executiveCore = [
       name: "Vidit Rane", 
       position: "Digital Communication", 
       department: "Digital",
-      image: "/viditrane.jpg",
+      image: "/viditrane-min.jpg",
       funFact: "Certified fumbler 🤹‍♂️",
       socialLinks: {
         linkedin: "#",
@@ -152,7 +152,7 @@ const executiveCore = [
       name: "Vishal Raina", 
       position: "Marketing Head", 
       department: "Marketing",
-      image: "/vishalraina.jpg",
+      image: "/vishalraina-min.jpg",
       funFact: "Kash is king 👑",
       socialLinks: {
         linkedin: "#",
@@ -174,7 +174,7 @@ const executiveCore = [
       name: "Vanshi Gathani", 
       position: "Public Relations", 
       department: "PR",
-      image: "/vanshigathani.jpg",
+      image: "/vanshigathani-min.jpg",
       funFact: "Eyes always on the prize. All 4 of them 👀",
       socialLinks: {
         linkedin: "#",
@@ -185,7 +185,7 @@ const executiveCore = [
       name: "Kshitij Aggarwal", 
       position: "Club Service", 
       department: "Service",
-      image: "/kshitijaggarwal.jpg",
+      image: "/kshitijaggarwal-min.jpg",
       funFact: "Rizzed em now they're MIA 💔",
       socialLinks: {
         linkedin: "#",
@@ -240,7 +240,7 @@ const executiveCore = [
       name: "Heer Gandhi", 
       position: "Sports Director", 
       department: "Sports",
-      image: "/heergandhi.jpg",
+      image: "/heergandhi-min.jpg",
       funFact: "Only believe in Jassi bhai 🙏",
       socialLinks: {
         linkedin: "#",
