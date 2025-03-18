@@ -294,7 +294,7 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
       {/* Month indicator */}
      
 
-<div className="container mx-auto px-4 h-full flex flex-col md:flex-row items-center justify-center gap-8 py-12"> 
+<div className="container mx-auto pl-24 h-full flex flex-col md:flex-row items-center justify-center gap-12 py-12"> 
         {/* Image */}
         <motion.div
           className={cn(

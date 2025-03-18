@@ -240,7 +240,7 @@ const executiveCore = [
       name: "Heer Gandhi", 
       position: "Sports Director", 
       department: "Sports",
-      image: "/heergandhi-min.jpg",
+      image: "/heergandhi.JPG",
       funFact: "Only believe in Jassi bhai 🙏",
       socialLinks: {
         linkedin: "#",
@@ -260,7 +260,7 @@ const executiveCore = [
     },
     { 
       name: "Arjun", 
-      position: "Community Services", 
+      position: "Professional Development", 
       department: "Service",
       image: "/arjun.jpg",
       funFact: "BD in Manali 🏔️",
