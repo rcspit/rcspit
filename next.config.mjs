@@ -1,7 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     eslint: {
-    ignoreDuringBuilds: true,
-},};
+        ignoreDuringBuilds: true,
+        
+    },
+     images: {
+    unoptimized: true,
+  },
+};
 
 export default nextConfig;
