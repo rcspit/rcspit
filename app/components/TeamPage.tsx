@@ -261,7 +261,7 @@ const executiveCore = [
     { 
       name: "Arjun", 
       position: "Professional Development", 
-      department: "Service",
+      department: "Development",
       image: "/arjun.jpg",
       funFact: "BD in Manali 🏔️",
       socialLinks: {
