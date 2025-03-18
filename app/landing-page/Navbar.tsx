@@ -116,7 +116,7 @@ export default function Navbar() {
                 transition={{ duration: 0.6 }}
                 className="relative h-10 w-10 md:h-16 md:w-16 overflow-visible"
               >
-                <img src="../images/rc_logo_trans.png" alt="Rotaract Logo" className="h-full w-full object-contain" />
+                <img src="../rc_logo_trans.png" alt="Rotaract Logo" className="h-full w-full object-contain" />
                 <motion.div
                   animate={{ rotate: 360 }}
                   transition={{ duration: 8, repeat: Number.POSITIVE_INFINITY, ease: "linear" }}

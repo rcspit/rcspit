@@ -126,7 +126,7 @@ const ContactPage = () => {
           >
             <div className="flex items-center">
               <motion.img
-                src="../images/rc_logo_trans.png?height=60&width=60"
+                src="../rc_logo_trans.png?height=60&width=60"
                 alt="Rotaract Club Of SPIT"
                 className="h-16 w-16 mr-4"
                 whileHover={{ rotate: 10 }}

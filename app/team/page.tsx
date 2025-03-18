@@ -7,7 +7,7 @@ const Teams = () => {
   return (
     <div>
   
-          <Image src="/images/RC_Team.png" alt="hero" width={1980} height={1020} className=' max-h-screen'  />
+          <Image src="/RC_Team.png" alt="hero" width={1980} height={1020} className=' max-h-screen'  />
           <TeamPage/> 
     </div>
   )

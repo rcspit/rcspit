@@ -6,7 +6,7 @@ export const useImageGallery = (totalImages: number, displayedImages: number) =>
 
   useEffect(() => {
     // Simulate loading images from the public folder
-    setImages(Array.from({ length: totalImages }, (_, i) => `/images/image${i + 1}.jpg`))
+    setImages(Array.from({ length: totalImages }, (_, i) => `/image${i + 1}.jpg`))
   }, [totalImages])
 
   useEffect(() => {

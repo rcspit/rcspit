@@ -97,8 +97,8 @@ const Testimonials = () => {
       }}
     >
       <div className="absolute inset-0 left-1/2 z-0 h-[200%] w-3/4 -translate-x-1/2 rounded-full bg-gradient-to-b from-background to-transparent mix-blend-screen blur-3xl dark:mix-blend-darken" />
-      <img src="/images/bg-light.png" className="absolute z-0 top-48 right-0 transform -translate-x-1/2 -translate-y-1/2 size-48 opacity-65 hover:scale-75 transition ease-in-out duration-300 hover:rotate-45" />
-      <img src="/images/bg.png" className="absolute z-0 -bottom-40 left-56 transform -translate-x-1/2 -translate-y-1/2 size-98 opacity-45 hover:scale-75 transition ease-in-out duration-300 hover:-rotate-45" />
+      <img src="/bg-light.png" className="absolute z-0 top-48 right-0 transform -translate-x-1/2 -translate-y-1/2 size-48 opacity-65 hover:scale-75 transition ease-in-out duration-300 hover:rotate-45" />
+      <img src="/bg.png" className="absolute z-0 -bottom-40 left-56 transform -translate-x-1/2 -translate-y-1/2 size-98 opacity-45 hover:scale-75 transition ease-in-out duration-300 hover:-rotate-45" />
       <h3 className="mb-10 text-center text-3xl font-bold leading-none z-30 text-blue-500 text-foreground md:text-4xl lg:text-5xl">
         Wall <span className="italic">of</span> Love
       </h3>
