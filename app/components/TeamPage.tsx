@@ -27,7 +27,7 @@ const executiveCore = [
       name: "Jai Shah", 
       position: "President",
       department: "Executive",
-      image: "/images/jaishah.jpg",
+      image: "/jaishah.jpg",
       funFact: "Love to u ❤️",
       socialLinks: {
         linkedin: "#",
@@ -39,7 +39,7 @@ const executiveCore = [
       name: "Dhruv Shah",
       position: "Secretary, Finance Head",
       department: "Executive",
-      image: "/images/dhruvshah.jpg",
+      image: "/dhruvshah.jpg",
       funFact: "Bata bro sort karte hai 🤝",
       socialLinks: {
         linkedin: "#",
@@ -50,7 +50,7 @@ const executiveCore = [
       name: "Aaron Mascarenhas", 
       position: "Vice President",
       department: "Executive",
-      image: "/images/aaronmascarenhas.jpg",
+      image: "/aaronmascarenhas.jpg",
       funFact: "Attachment Issues Expert 🧠",
       socialLinks: {
         linkedin: "#",
@@ -61,7 +61,7 @@ const executiveCore = [
       name: "Tanay Kinariwala",
       position: "Joint Secretary",
       department: "Executive",
-      image: "/images/tanaykinariwala.jpg",
+      image: "/tanaykinariwala.jpg",
       funFact: "Doesn't have autocorrect 🤷‍♂️",
       socialLinks: {
         linkedin: "#",
@@ -72,7 +72,7 @@ const executiveCore = [
       name: "Harsh Bhatt",
       position: "Treasurer",
       department: "Executive",
-      image: "/images/harshbhatt.jpg",
+      image: "/harshbhatt.jpg",
       funFact: "How many chairs? 🪑",
       socialLinks: {
         linkedin: "#",
@@ -83,7 +83,7 @@ const executiveCore = [
       name: "Ria Talsania",
       position: "Sergeant-At-Arms",
       department: "Executive",
-      image: "/images/riatalsania.jpg",
+      image: "/riatalsania.jpg",
       funFact: "Sky full of stars 🌌",
       socialLinks: {
         linkedin: "#",
@@ -94,7 +94,7 @@ const executiveCore = [
       name: "Devika Nikam",
       position: "HRD",
       department: "Executive",
-      image: "/images/devikanikam.jpg",
+      image: "/devikanikam.jpg",
       funFact: "999+ unread msgs 📥",
       socialLinks: {
         linkedin: "#",
@@ -108,7 +108,7 @@ const executiveCore = [
       name: "Vidit Rane", 
       position: "Digital Communication", 
       department: "Digital",
-      image: "/images/viditrane.jpg",
+      image: "/viditrane.jpg",
       funFact: "Certified fumbler 🤹‍♂️",
       socialLinks: {
         linkedin: "#",
@@ -119,7 +119,7 @@ const executiveCore = [
       name: "Anushka Kenia", 
       position: "Digital Communication", 
       department: "Digital",
-      image: "/images/anushkakenia.jpg",
+      image: "/anushkakenia.jpg",
       funFact: "I'd explain, but nap first 😴",
       socialLinks: {
         linkedin: "#",
@@ -130,7 +130,7 @@ const executiveCore = [
       name: "Rishi Sharma", 
       position: "Marketing Head", 
       department: "Marketing",
-      image: "/images/rishisharma.jpg",
+      image: "/rishisharma.jpg",
       funFact: "Marketing karo paise nai hai 💸",
       socialLinks: {
         linkedin: "#",
@@ -141,7 +141,7 @@ const executiveCore = [
       name: "Anjali Bobade", 
       position: "Marketing Head", 
       department: "Marketing",
-      image: "/images/anjalibobade.jpg",
+      image: "/anjalibobade.jpg",
       funFact: "I don't trip I do random gravity checks 🌍",
       socialLinks: {
         linkedin: "#",
@@ -152,7 +152,7 @@ const executiveCore = [
       name: "Vishal Raina", 
       position: "Marketing Head", 
       department: "Marketing",
-      image: "/images/vishalraina.jpg",
+      image: "/vishalraina.jpg",
       funFact: "Kash is king 👑",
       socialLinks: {
         linkedin: "#",
@@ -163,7 +163,7 @@ const executiveCore = [
       name: "Darsh Tulsiyan", 
       position: "Public Relations", 
       department: "PR",
-      image: "/images/darshtulsiyan.jpg",
+      image: "/darshtulsiyan.jpg",
       funFact: "Professional Prompt Engineer 🧑🏻‍💻",
       socialLinks: {
         linkedin: "#",
@@ -174,7 +174,7 @@ const executiveCore = [
       name: "Vanshi Gathani", 
       position: "Public Relations", 
       department: "PR",
-      image: "/images/vanshigathani.jpg",
+      image: "/vanshigathani.jpg",
       funFact: "Eyes always on the prize. All 4 of them 👀",
       socialLinks: {
         linkedin: "#",
@@ -185,7 +185,7 @@ const executiveCore = [
       name: "Kshitij Aggarwal", 
       position: "Club Service", 
       department: "Service",
-      image: "/images/kshitijaggarwal.jpg",
+      image: "/kshitijaggarwal.jpg",
       funFact: "Rizzed em now they're MIA 💔",
       socialLinks: {
         linkedin: "#",
@@ -196,7 +196,7 @@ const executiveCore = [
       name: "Mahir Shah", 
       position: "Professional Development", 
       department: "Development",
-      image: "/images/mahirshah.jpg",
+      image: "/mahirshah.jpg",
       funFact: "PD in Mumbai 🌆",
       socialLinks: {
         linkedin: "#",
@@ -207,7 +207,7 @@ const executiveCore = [
       name: "Hetanshi Shah", 
       position: "International Services", 
       department: "International",
-      image: "/images/hetanshishah.jpg",
+      image: "/hetanshishah.jpg",
       funFact: "I (over)think then I forget 🤯",
       socialLinks: {
         linkedin: "#",
@@ -218,7 +218,7 @@ const executiveCore = [
       name: "Pushkar Mhatre", 
       position: "International Services", 
       department: "International",
-      image: "/images/pushhkarmhatre.jpg",
+      image: "/pushhkarmhatre.jpg",
       funFact: "Menace 😈",
       socialLinks: {
         linkedin: "#",
@@ -229,7 +229,7 @@ const executiveCore = [
       name: "Sakshi Jadhav", 
       position: "Social Media Manager", 
       department: "Digital",
-      image: "/images/sakshijadhav.jpg",
+      image: "/sakshijadhav.jpg",
       funFact: "Knows insta algorithm but not DSA 📊",
       socialLinks: {
         linkedin: "#",
@@ -240,7 +240,7 @@ const executiveCore = [
       name: "Heer Gandhi", 
       position: "Sports Director", 
       department: "Sports",
-      image: "/images/heergandhi.jpg",
+      image: "/heergandhi.jpg",
       funFact: "Only believe in Jassi bhai 🙏",
       socialLinks: {
         linkedin: "#",
@@ -251,7 +251,7 @@ const executiveCore = [
       name: "Parth Palekar", 
       position: "Community Services", 
       department: "Service",
-      image: "/images/parthpalekar.jpg",
+      image: "/parthpalekar.jpg",
       funFact: "Figuring it out 🧩",
       socialLinks: {
         linkedin: "#",
@@ -262,7 +262,7 @@ const executiveCore = [
       name: "Arjun", 
       position: "Community Services", 
       department: "Service",
-      image: "/images/arjun.jpg",
+      image: "/arjun.jpg",
       funFact: "BD in Manali 🏔️",
       socialLinks: {
         linkedin: "#",
