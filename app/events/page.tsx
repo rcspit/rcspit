@@ -21,6 +21,28 @@ const events = [
     location: "Mahim Beach",
   },
   {
+    id: 2,
+    title: "The AI/ML Workshop",
+    month: "October",
+    description:
+      "Organized an AI/ML Workshop",
+    image: "/event-aiml.jpg",
+    date: "October 19, 2024",
+    time: "9:00 AM - 5:00 PM",
+    location: "S.P.I.T, Andheri",
+  },
+  {
+    id: 3,
+    title: "Umeed Clothes Donation Drive",
+    month: "October",
+    description:
+      "Organized a clothes donation drive.",
+    image: "/event-umeed.jpg",
+    date: "October 21, 2024",
+    time: "4:00 PM - 7:00 PM",
+    location: "Near the College Premises",
+  },
+  {
     id: 4,
     title: "The Trek",
     month: "November",
@@ -32,26 +54,26 @@ const events = [
     location: "Raigad Fort",
   },
   {
-    id: 3,
-    title: "Technovate Hakcathon",
+    id: 12,
+    title: "Technovate Hakcathon [R.C 3141 District Event]",
     month: "November",
     description:
-      "Annual hackathon to promote innovation and technology in the community. Compete with fellow tech enthusiasts to develop solutions to real-world problems and win exciting prizes.",
+      "Annual hackathon by the District to promote innovation and technology in the community. Compete with fellow tech enthusiasts to develop solutions to real-world problems and win exciting prizes.",
     image: "/event-hack.jpg",
     date: "November 9-10, 2024",
     time: "All Day",
     location: "S.P.I.T, Andheri",
   },
   {
-    id: 9,
-    title: "MIPS Movie Initiative",
-    month: "February",
+    id: 5,
+    title: "Art Shaala",
+    month: "January",
     description:
-      "Annual fundraising event to support our community projects for the year. Join us for an elegant evening of dining, entertainment, and charitable giving to support our initiatives.",
-    image: "/event-movie.jpg",
-    date: "February 15, 2025",
-    time: "7:00 PM - 10:00 PM",
-    location: "Inorbit Mall, Andheri",
+      "Connect with professionals and fellow Rotaractors in a casual networking setting. Expand your professional network and explore potential career opportunities in a relaxed atmosphere.",
+    image: "/event-art.jpg",
+    date: "January 26, 2025",
+    time: "6:00 PM - 9:00 PM",
+    location: "S.P.I.T, Andheri",
   },
   {
     id: 6,
@@ -64,6 +86,29 @@ const events = [
     time: "9:00 AM - 4:00 PM",
     location: "S.P.I.T, Andheri",
   },
+  {
+    id: 7,
+    title: "Dil Dhadakne Do",
+    month: "February",
+    description:
+      "Organized a casual event for the youth.",
+    image: "/event-prom.jpg",
+    date: "February 12, 2025",
+    time: "10:00 AM - 3:00 PM",
+    location: "The Dansing Bottle",
+  },
+  {
+    id: 9,
+    title: "MIPS Movie Initiative",
+    month: "February",
+    description:
+      "Annual fundraising event to support our community projects for the year. Join us for an elegant evening of dining, entertainment, and charitable giving to support our initiatives.",
+    image: "/event-movie.jpg",
+    date: "February 15, 2025",
+    time: "7:00 PM - 10:00 PM",
+    location: "Inorbit Mall, Andheri",
+  },
+  
   {
     id: 11,
     title: "The Pad Project",
@@ -86,39 +131,8 @@ const events = [
     time: "All Day",
     location: "S.P.I.T, Andheri",
   },
-  {
-    id: 7,
-    title: "Dil Dhadakne Do",
-    month: "February",
-    description:
-      "Organized a casual event for the youth.",
-    image: "/event-prom.jpg",
-    date: "February 12, 2025",
-    time: "10:00 AM - 3:00 PM",
-    location: "The Dansing Bottle",
-  },
-  {
-    id: 2,
-    title: "The AI/ML Workshop",
-    month: "October",
-    description:
-      "Organized an AI/ML Workshop",
-    image: "/event-aiml.jpg",
-    date: "October 19, 2024",
-    time: "9:00 AM - 5:00 PM",
-    location: "S.P.I.T, Andheri",
-  },
-  {
-    id: 5,
-    title: "Art Shaala",
-    month: "January",
-    description:
-      "Connect with professionals and fellow Rotaractors in a casual networking setting. Expand your professional network and explore potential career opportunities in a relaxed atmosphere.",
-    image: "/event-art.jpg",
-    date: "January 26, 2025",
-    time: "6:00 PM - 9:00 PM",
-    location: "S.P.I.T, Andheri",
-  },
+  
+  
   {
     id: 10,
     title: "A Fun Day Out",
@@ -130,17 +144,7 @@ const events = [
     time: "10:00 AM - 4:00 PM",
     location: "Near the College Premises",
   },
-  {
-    id: 3,
-    title: "Umeed Clothes Donation Drive",
-    month: "October",
-    description:
-      "Organized a clothes donation drive.",
-    image: "/event-umeed.jpg",
-    date: "October 21, 2024",
-    time: "4:00 PM - 7:00 PM",
-    location: "Near the College Premises",
-  },
+  
 
 ]
 

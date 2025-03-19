@@ -259,6 +259,17 @@ const executiveCore = [
       }
     },
     { 
+      name: "Aparna Jha", 
+      position: "Community Services", 
+      department: "Service",
+      image: "/aparnajha.JPG",
+      funFact: "Overworked and underpaid.",
+      socialLinks: {
+        linkedin: "#",
+        instagram: "#"
+      }
+    },
+    { 
       name: "Arjun", 
       position: "Professional Development", 
       department: "Development",
