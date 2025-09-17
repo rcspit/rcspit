@@ -144,6 +144,23 @@ const Footer: React.FC = () => {
         >
           <p className="text-lg font-medium">&copy; {currentYear} Rotaract Club of SPIT. All rights reserved.</p>
         </motion.div>
+        {/* Acknowledgment */}
+        <motion.div
+          className="mt-12 text-center text-base font-medium text-blue-700"
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          transition={{ delay: 0.3, duration: 0.8 }}
+          viewport={{ once: true }}
+        >
+          <p>
+            Powered by <span className="font-semibold">Vivek Gangwani</span> &{" "}
+            <span className="font-semibold">Mansi Dhamne</span> | Co-Powered by{" "}
+            <span className="font-semibold">Mahir Shah</span>,{" "}
+            <span className="font-semibold">Tanay Kinariwala</span>,{" "}
+            <span className="font-semibold">Parth Palekar</span>
+          </p>
+        </motion.div>
+
       </div>
     </footer>
   )
