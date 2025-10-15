@@ -3,14 +3,14 @@ import { cn } from "@/lib/utils";
 import { useEffect, useRef, useState } from "react";
 
 export const BackgroundGradientAnimation = ({
-    gradientBackgroundStart = "rgb(230, 240, 255)",
-    gradientBackgroundEnd = "rgb(200, 220, 255)",
-    firstColor = "135, 206, 250",  // Light Sky Blue
-    secondColor = "173, 216, 230", // Light Blue
-    thirdColor = "176, 224, 230",  // Powder Blue
-    fourthColor = "175, 238, 238", // Pale Turquoise
-    fifthColor = "224, 255, 255",  // Light Cyan
-    pointerColor = "100, 149, 237", // Cornflower Blue
+    gradientBackgroundStart = "rgb(245, 243, 237)",
+    gradientBackgroundEnd = "rgb(232, 226, 209)",
+    firstColor = "179, 168, 132",  // Base color #b3a884
+    secondColor = "209, 198, 168", // Light shade #d1c6a8
+    thirdColor = "232, 226, 209",  // Light tint #e8e2d1
+    fourthColor = "245, 243, 237", // Very light tint #f5f3ed
+    fifthColor = "155, 138, 107",  // Medium dark #9b8a6b
+    pointerColor = "125, 109, 82", // Dark shade #7d6d52
     size = "50%",
     blendingValue = "hard-light",
     children,

@@ -79,7 +79,7 @@ const ContactPage = () => {
                   placeholder="Your Name"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full px-6 py-4 rounded-xl border-2 border-gray-200 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-200 transition-all text-lg font-medium"
+                  className="w-full px-6 py-4 rounded-xl border-2 border-gray-200 focus:outline-none focus:border-[#9b8a6b] focus:ring-2 focus:ring-[#d1c6a8] transition-all text-lg font-medium"
                   required
                 />
               </div>
@@ -90,7 +90,7 @@ const ContactPage = () => {
                   placeholder="Your Email"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full px-6 py-4 rounded-xl border-2 border-gray-200 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-200 transition-all text-lg font-medium"
+                  className="w-full px-6 py-4 rounded-xl border-2 border-gray-200 focus:outline-none focus:border-[#9b8a6b] focus:ring-2 focus:ring-[#d1c6a8] transition-all text-lg font-medium"
                   required
                 />
               </div>
@@ -101,13 +101,13 @@ const ContactPage = () => {
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                   rows={5}
-                  className="w-full px-6 py-4 rounded-xl border-2 border-gray-200 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-200 transition-all text-lg font-medium resize-none"
+                  className="w-full px-6 py-4 rounded-xl border-2 border-gray-200 focus:outline-none focus:border-[#9b8a6b] focus:ring-2 focus:ring-[#d1c6a8] transition-all text-lg font-medium resize-none"
                   required
                 ></textarea>
               </div>
               <motion.button
                 type="submit"
-                className="w-full py-5 px-8 rounded-xl bg-gradient-to-r from-blue-600 to-blue-400 text-white font-bold text-lg hover:from-blue-700 hover:to-blue-500 transition-all shadow-lg hover:shadow-xl"
+                className="w-full py-5 px-8 rounded-xl bg-gradient-to-r from-[#5f5239] to-[#9b8a6b] text-white font-bold text-lg hover:from-[#4a3d2a] hover:to-[#7d6d52] transition-all shadow-lg hover:shadow-xl"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
               >
@@ -132,12 +132,12 @@ const ContactPage = () => {
                 whileHover={{ rotate: 10 }}
                 transition={{ duration: 0.3 }}
               />
-              <h2 className="text-3xl text-blue-600 font-bold">Rotaract Club Of SPIT</h2>
+              <h2 className="text-3xl text-[#5f5239] font-bold">Rotaract Club Of SPIT</h2>
             </div>
 
             <div className="space-y-8 pl-2">
               <motion.div className="flex items-start group" whileHover={{ x: 5 }} transition={{ duration: 0.3 }}>
-                <div className="p-4 bg-blue-100 rounded-2xl text-blue-600 mr-6 group-hover:bg-blue-200 transition-colors">
+                <div className="p-4 bg-[#e8e2d1] rounded-2xl text-[#5f5239] mr-6 group-hover:bg-[#d1c6a8] transition-colors">
                   <MapPin size={32} />
                 </div>
                 <div>
@@ -151,7 +151,7 @@ const ContactPage = () => {
         
 
               <motion.div className="flex items-start group" whileHover={{ x: 5 }} transition={{ duration: 0.3 }}>
-                <div className="p-4 bg-blue-100 rounded-2xl text-blue-600 mr-6 group-hover:bg-blue-200 transition-colors">
+                <div className="p-4 bg-[#e8e2d1] rounded-2xl text-[#5f5239] mr-6 group-hover:bg-[#d1c6a8] transition-colors">
                   <Mail size={32} />
                 </div>
                 <div>

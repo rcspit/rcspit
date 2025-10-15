@@ -1,7 +1,7 @@
 /* Base Section Styles */
 .impact-section {
     position: relative;
-    background: linear-gradient(to bottom right, #2563eb, #1e40af);
+    background: linear-gradient(to bottom right, #b3a884, #9b8a6b);
     color: white;
     padding: 5rem 0;
     overflow: hidden;
@@ -29,7 +29,7 @@
     right: 0;
     width: 400px;
     height: 400px;
-    background: #60a5fa;
+    background: #d1c6a8;
     animation: float 15s ease-in-out infinite;
     animation-delay: -7s;
   }
@@ -93,7 +93,7 @@
   .impact-card-bg {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to bottom right, #e0f2fe, #bae6fd);
+    background: linear-gradient(to bottom right, #f5f3ed, #e8e2d1);
     opacity: 0;
     transition: opacity 0.3s;
     z-index: 1;
@@ -106,7 +106,7 @@
   .impact-card-icon {
     z-index: 2;
     position: relative;
-    background: #2563eb;
+    background: #b3a884;
     color: white;
     font-size: 2.5rem;
     border-radius: 50%;
@@ -118,7 +118,7 @@
     z-index: 2;
     position: relative;
     font-size: 1.2rem;
-    color: #1e40af;
+    color: #7d6d52;
     margin-top: 1rem;
     font-weight: bold;
   }
@@ -127,7 +127,7 @@
     z-index: 2;
     position: relative;
     font-size: 2rem;
-    color: #1e3a8a;
+    color: #5f5239;
     font-weight: bold;
   }
   
@@ -140,7 +140,7 @@
   .impact-description-title {
     font-size: 1.75rem;
     margin-bottom: 1rem;
-    color: #bfdbfe;
+    color: #d1c6a8;
   }
   
   .impact-description-text {
@@ -148,7 +148,7 @@
     margin: 0 auto;
     font-size: 1.125rem;
     line-height: 1.6;
-    color: #e0f2fe;
+    color: #e8e2d1;
   }
   
   .impact-cta {
@@ -156,7 +156,7 @@
     margin-top: 1.5rem;
     padding: 0.75rem 2rem;
     background: white;
-    color: #2563eb;
+    color: #b3a884;
     font-weight: bold;
     border-radius: 999px;
     text-decoration: none;
@@ -164,7 +164,7 @@
   }
   
   .impact-cta:hover {
-    background: #bfdbfe;
+    background: #d1c6a8;
     transform: scale(1.05);
   }
   

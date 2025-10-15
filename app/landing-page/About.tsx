@@ -49,7 +49,7 @@ const About = () => {
 
   return (
     <AuroraBackground>
-    <section id="about" className=" overflow-hidden bg-gradient-to-br from-slate-50 to-blue-50 py-24 ">
+    <section id="about" className=" overflow-hidden bg-gradient-to-br from-slate-50 to-[#f5f3ed] py-24 ">
       {/* Background decorative elements */}
       
       <div ref={containerRef} className="container mx-auto px-6 lg:px-8">
@@ -68,7 +68,7 @@ const About = () => {
                 variants={textVariants}
                 className="text-4xl font-bold leading-tight text-slate-800 md:text-5xl"
               >
-                About <span className="bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent">Us</span>
+                About <span className="bg-gradient-to-r from-[#7d6d52] to-[#d1c6a8] bg-clip-text text-transparent">Us</span>
               </motion.h2>
               
               <motion.p 
@@ -84,9 +84,9 @@ const About = () => {
               </motion.p>
               
               <motion.div custom={3} variants={textVariants}>
-                <button className="group relative overflow-hidden rounded-full bg-gradient-to-r from-blue-600 to-cyan-500 px-8 py-3 font-medium text-white shadow-lg transition-all duration-300 hover:shadow-blue-300/30 hover:shadow-xl">
+                <button className="group relative overflow-hidden rounded-full bg-gradient-to-r from-[#5f5239] to-[#b3a884] px-8 py-3 font-medium text-white shadow-lg transition-all duration-300 hover:shadow-[#b3a884]/30 hover:shadow-xl">
                   <span className="relative z-10">Learn More</span>
-                  <span className="absolute inset-0 -z-0 scale-x-0 rounded-full bg-gradient-to-r from-blue-700 to-cyan-600 opacity-0 transition-all duration-300 group-hover:scale-x-100 group-hover:opacity-100"></span>
+                  <span className="absolute inset-0 -z-0 scale-x-0 rounded-full bg-gradient-to-r from-[#4a3d2a] to-[#9b8a6b] opacity-0 transition-all duration-300 group-hover:scale-x-100 group-hover:opacity-100"></span>
                 </button>
               </motion.div>
             </motion.div>
@@ -104,13 +104,13 @@ const About = () => {
             <div className="relative h-72 w-72 lg:h-96 lg:w-96">
               {/* Outer spinning ring */}
               <motion.div 
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-blue-400 to-cyan-400"
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-[#9b8a6b] to-[#d1c6a8]"
                 animate={{ 
                   rotate: 360,
                   background: [
-                    "linear-gradient(to bottom right, #38bdf8, #0284c7)",
-                    "linear-gradient(to bottom right, #0284c7, #38bdf8)",
-                    "linear-gradient(to bottom right, #38bdf8, #0284c7)"
+                    "linear-gradient(to bottom right, #b3a884, #7d6d52)",
+                    "linear-gradient(to bottom right, #7d6d52, #b3a884)",
+                    "linear-gradient(to bottom right, #b3a884, #7d6d52)"
                   ]
                 }}
                 transition={{ 
@@ -164,7 +164,7 @@ const About = () => {
               >
                 <div className="flex h-3/5 w-3/5 items-center justify-center rounded-full bg-white/90 shadow-2xl backdrop-blur-sm">
                   <motion.span 
-                    className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-3xl font-bold text-transparent"
+                    className="bg-gradient-to-r from-[#5f5239] to-[#b3a884] bg-clip-text text-3xl font-bold text-transparent"
                     animate={{ 
                       textShadow: [
                         "0 0 5px rgba(56, 189, 248, 0)",

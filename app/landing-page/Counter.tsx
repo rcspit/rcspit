@@ -83,7 +83,7 @@ const CounterSection = () => {
             className="flex flex-col items-center justify-center space-y-4 rounded-2xl bg-white/10 p-8 backdrop-blur-sm"
           >
             <div className="relative">
-              <div className="absolute -inset-4 rounded-full bg-blue-400/20 blur-lg"></div>
+              <div className="absolute -inset-4 rounded-full bg-[#9b8a6b]/20 blur-lg"></div>
               <motion.div
                 className="relative text-6xl font-bold"
                 >
@@ -93,7 +93,7 @@ const CounterSection = () => {
                     end={2012}
                     duration={3}
                     separator=","
-                    className="bg-gradient-to-r from-white to-blue-100 bg-clip-text "
+                    className="bg-gradient-to-r from-white to-[#e8e2d1] bg-clip-text "
                   />
                 )}
               </motion.div>
@@ -121,7 +121,7 @@ const CounterSection = () => {
                   <motion.div
                     custom={i}
                     variants={lineVariants}
-                    className=" mt-1 h-px  bg-gradient-to-r from-transparent via-blue-200 to-transparent"
+                    className=" mt-1 h-px  bg-gradient-to-r from-transparent via-[#d1c6a8] to-transparent"
                   ></motion.div>
                 </div>
               ))}
@@ -137,7 +137,7 @@ const CounterSection = () => {
             className="flex flex-col items-center justify-center space-y-4 rounded-2xl bg-white/10 p-8 backdrop-blur-sm"
           >
             <div className="relative">
-              <div className="absolute -inset-4 rounded-full bg-blue-400/20 blur-lg"></div>
+              <div className="absolute -inset-4 rounded-full bg-[#9b8a6b]/20 blur-lg"></div>
               <motion.div
                 className="relative text-6xl font-bold"
                  >
@@ -147,7 +147,7 @@ const CounterSection = () => {
                     end={10000}
                     duration={3}
                     separator=","
-                    className="bg-gradient-to-r from-white to-blue-100 bg-clip-text"
+                    className="bg-gradient-to-r from-white to-[#e8e2d1] bg-clip-text"
                   />
                 )}
               </motion.div>

@@ -195,7 +195,7 @@ const Card: React.FC<CardItem> = ({ title, images, price, para }) => {
       </div>
 
       {/* Card Content */}
-      <div className="p-6 text-center bg-gradient-to-r from-blue-50 to-blue-100">
+      <div className="p-6 text-center bg-gradient-to-r from-[#f5f3ed] to-[#e8e2d1]">
         <h3 className="text-2xl font-bold text-sky-900 mb-2">{title}</h3>
         <p className="text-sky-700 font-semibold mb-3">{price}</p>
         <p className="text-gray-700 text-sm">{para}</p>

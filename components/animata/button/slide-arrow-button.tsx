@@ -8,7 +8,7 @@ interface SlideArrowButtonProps extends React.ButtonHTMLAttributes<HTMLButtonEle
 
 export default function SlideArrowButton({
   text = "Get Started",
-  primaryColor = "#6f3cff",
+  primaryColor = "#b3a884",
   className = "",
   ...props
 }: SlideArrowButtonProps) {

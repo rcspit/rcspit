@@ -103,10 +103,10 @@ export default function Navbar() {
             }}
           >
             {/* Left Gradient Accent */}
-            <div className="absolute -left-3 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-gradient-to-r from-blue-300/40 to-blue-100/10 blur-md"></div>
+            <div className="absolute -left-3 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-gradient-to-r from-[#b3a884]/40 to-[#e8e2d1]/10 blur-md"></div>
 
             {/* Right Gradient Accent */}
-            <div className="absolute -right-3 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-gradient-to-l from-blue-300/40 to-blue-100/10 blur-md"></div>
+            <div className="absolute -right-3 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-gradient-to-l from-[#b3a884]/40 to-[#e8e2d1]/10 blur-md"></div>
 
             {/* Logo and Name */}
             <Link href="/" className="flex items-center space-x-3 group">
@@ -141,7 +141,7 @@ export default function Navbar() {
                   hasScrolled ? "text-md text-gray-800" : "text-lg text-gray-800"
                 }`}
               >
-                <span className="text-blue-600">Rotaract</span> Club of SPIT
+                <span className="text-[#5f5239]">Rotaract</span> Club of SPIT
               </motion.span>
             </Link>
 
@@ -166,13 +166,13 @@ export default function Navbar() {
                   >
                     <item.icon
                       className={`mr-1 h-4 w-4 ${
-                        activeItem === item.href ? "text-blue-600" : "text-gray-700 group-hover:text-blue-600"
+                        activeItem === item.href ? "text-[#5f5239]" : "text-gray-700 group-hover:text-[#5f5239]"
                       }`}
                     />
                     <span
                       className={`relative z-10
                         ${hasScrolled ? "text-[10px]" : "w-[100%] text-[13px]"}  ${
-                        activeItem === item.href ? "text-blue-600" : "text-gray-700 group-hover:text-blue-600"
+                        activeItem === item.href ? "text-[#5f5239]" : "text-gray-700 group-hover:text-[#5f5239]"
                       }`}
                     >
                       {item.label}
@@ -185,7 +185,7 @@ export default function Navbar() {
                       whileHover={{
                         opacity: 1,
                         scale: 1,
-                        backgroundColor: "rgba(219, 234, 254, 0.4)", // blue-100 with opacity
+                        backgroundColor: "rgba(232, 226, 209, 0.4)", // blue-100 with opacity
                       }}
                       transition={{ duration: 0.2 }}
                     />
@@ -205,7 +205,7 @@ export default function Navbar() {
     fill="none"
     stroke="currentColor"
     strokeWidth="2"
-    className="text-blue-500"
+    className="text-[#7d6d52]"
   />
 </svg>
 
@@ -220,7 +220,7 @@ export default function Navbar() {
             <motion.button
               whileTap={{ scale: 0.95 }}
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden flex items-center justify-center h-10 w-10 rounded-full bg-blue-50 text-blue-600 hover:bg-blue-100 transition-colors"
+              className="md:hidden flex items-center justify-center h-10 w-10 rounded-full bg-[#f5f3ed] text-[#5f5239] hover:bg-[#e8e2d1] transition-colors"
               aria-label="Toggle menu"
             >
               <span className="sr-only">Open main menu</span>
@@ -268,8 +268,8 @@ export default function Navbar() {
                     href={item.href}
                     className={`relative flex items-center px-4 py-3 text-md font-bold rounded-lg transition-colors ${
                       activeItem === item.href
-                        ? "bg-blue-50 text-blue-600"
-                        : "text-gray-700 hover:bg-gray-50 hover:text-blue-600"
+                        ? "bg-[#f5f3ed] text-[#5f5239]"
+                        : "text-gray-700 hover:bg-gray-50 hover:text-[#5f5239]"
                     }`}
                     onClick={() => handleNavClick(item.href)}
                   >
@@ -293,7 +293,7 @@ export default function Navbar() {
                             stroke="currentColor"
                             strokeWidth="2"
                             strokeDasharray="38 50"
-                            className="text-blue-500"
+                            className="text-[#7d6d52]"
                           />
                         </svg>
                       </motion.div>

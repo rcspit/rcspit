@@ -45,7 +45,7 @@ const Footer: React.FC = () => {
   }
 
   return (
-    <footer className="bg-gradient-to-r from-blue-50 via-blue-100 to-blue-50 text-blue-900">
+    <footer className="bg-gradient-to-r from-[#f5f3ed] via-[#e8e2d1] to-[#f5f3ed] text-[#2a2117]">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 pt-20 pb-10">
         <motion.div
           className="grid grid-cols-1 md:grid-cols-4 gap-12"
@@ -67,7 +67,7 @@ const Footer: React.FC = () => {
                 <motion.a
                   key={index}
                   href={social.href}
-                  className="p-3 bg-white rounded-full text-blue-600 hover:text-blue-800 hover:bg-blue-50 transition-colors shadow-sm"
+                  className="p-3 bg-white rounded-full text-[#5f5239] hover:text-[#3a2f1f] hover:bg-[#f5f3ed] transition-colors shadow-sm"
                   aria-label={social.label}
                   whileHover={{ y: -5, scale: 1.1 }}
                   whileTap={{ scale: 0.95 }}
@@ -86,7 +86,7 @@ const Footer: React.FC = () => {
                 <motion.li key={index} whileHover={{ x: 5 }}>
                   <Link
                     href={link.href}
-                    className="text-lg font-medium hover:text-blue-600 transition-colors inline-block"
+                    className="text-lg font-medium hover:text-[#5f5239] transition-colors inline-block"
                   >
                     {link.name}
                   </Link>
@@ -105,7 +105,7 @@ const Footer: React.FC = () => {
               <p className="mt-4">
                 <a
                   href="mailto:rotaractspit2021@gmail.com"
-                  className="text-blue-600 hover:text-blue-800 hover:underline transition-colors"
+                  className="text-[#5f5239] hover:text-[#3a2f1f] hover:underline transition-colors"
                 >
                   rotaract@spit.ac.in
                 </a>
@@ -121,10 +121,10 @@ const Footer: React.FC = () => {
               <input
                 type="email"
                 placeholder="Your email address"
-                className="px-5 py-4 rounded-xl border-2 border-blue-100 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-200 transition-all text-lg"
+                className="px-5 py-4 rounded-xl border-2 border-[#e8e2d1] focus:outline-none focus:border-[#9b8a6b] focus:ring-2 focus:ring-[#d1c6a8] transition-all text-lg"
               />
               <motion.button
-                className="px-5 py-4 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-700 transition-colors"
+                className="px-5 py-4 bg-[#5f5239] text-white font-bold rounded-xl hover:bg-[#4a3d2a] transition-colors"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
               >
@@ -136,7 +136,7 @@ const Footer: React.FC = () => {
 
         {/* Copyright */}
         <motion.div
-          className="mt-16 pt-8 border-t border-blue-200 text-center"
+          className="mt-16 pt-8 border-t border-[#d1c6a8] text-center"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ delay: 0.5, duration: 0.8 }}
@@ -146,7 +146,7 @@ const Footer: React.FC = () => {
         </motion.div>
         {/* Acknowledgment */}
         <motion.div
-          className="mt-12 text-center text-base font-medium text-blue-700"
+          className="mt-12 text-center text-base font-medium text-[#4a3d2a]"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ delay: 0.3, duration: 0.8 }}

@@ -260,7 +260,7 @@ function FullScreenEvent({ event, index }: EventProps) {
   })
 
   // Alternate between pastel blue and white
-  const bgColor = index % 2 === 0 ? "bg-gradient-to-br from-blue-300 to-blue-200" : "bg-gradient-to-br from-white to-blue-200"
+  const bgColor = index % 2 === 0 ? "bg-gradient-to-br from-[#b3a884] to-[#d1c6a8]" : "bg-gradient-to-br from-white to-[#d1c6a8]"
   const textColor = index % 2 === 0 ? "text-gray-900" : "text-gray-800"
 const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with other transforms
 
@@ -336,7 +336,7 @@ const monthX = useTransform(scrollYProgress, [0, 1], [0, -200]) // Add this with
   className="absolute bottom-10 right-10 opacity-50 pointer-events-none"
   style={{ x: monthX }}
 >
-  <span className="text-[30px] md:text-[60px] font-bold text-blue-900">
+  <span className="text-[30px] md:text-[60px] font-bold text-[#2a2117]">
     {event.month}
   </span>
 </motion.div>

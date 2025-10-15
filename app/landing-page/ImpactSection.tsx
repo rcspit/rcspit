@@ -173,13 +173,13 @@ const ImpactCard: React.FC<ImpactCardProps> = ({ icon, title, value, index }) =>
       className="group relative overflow-hidden rounded-2xl bg-white/10 p-8 shadow-xl transition-all duration-300 backdrop-blur-sm bg-gradient-to-b from-sky-50 via-blue-200 to-sky-100"
     >
       {/* Background gradient that animates on hover */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-cyan-400/20 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-[#9b8a6b]/20 to-[#d1c6a8]/20 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
 
       {/* Card content */}
       <div className="relative z-10">
         <motion.div
           variants={iconVariants}
-          className="mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-500 to-cyan-400 p-4 text-black shadow-lg shadow-blue-500/20 transition-all duration-300 group-hover:shadow-blue-500/30"
+          className="mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br from-[#7d6d52] to-[#d1c6a8] p-4 text-black shadow-lg shadow-[#7d6d52]/20 transition-all duration-300 group-hover:shadow-[#7d6d52]/30"
         >
           {icon}
         </motion.div>
@@ -200,13 +200,13 @@ const ImpactCard: React.FC<ImpactCardProps> = ({ icon, title, value, index }) =>
             initial={{ width: 0 }}
             animate={isInView ? { width: "100%" } : { width: 0 }}
             transition={{ duration: 0.8, delay: 0.5 + index * 0.1 }}
-            className="mt-2 h-1 rounded-full bg-gradient-to-r from-cyan-400 to-blue-300"
+            className="mt-2 h-1 rounded-full bg-gradient-to-r from-[#d1c6a8] to-[#b3a884]"
           ></motion.div>
         </motion.div>
       </div>
 
       {/* Decorative corner accent */}
-      <div className="absolute -bottom-2 -right-2 h-16 w-16 rounded-full bg-gradient-to-br from-blue-300/50 to-cyan-300/50 opacity-50 blur-xl transition-all duration-300 group-hover:opacity-80"></div>
+      <div className="absolute -bottom-2 -right-2 h-16 w-16 rounded-full bg-gradient-to-br from-[#b3a884]/50 to-[#d1c6a8]/50 opacity-50 blur-xl transition-all duration-300 group-hover:opacity-80"></div>
     </motion.div>
   )
 }
@@ -264,7 +264,7 @@ export default function ImpactSection() {
           <span className="relative">
             Impact
             <motion.span
-              className="absolute -bottom-2 left-0 h-1 w-full bg-gradient-to-r from-cyan-400 to-blue-300"
+              className="absolute -bottom-2 left-0 h-1 w-full bg-gradient-to-r from-[#d1c6a8] to-[#b3a884]"
               initial={{ width: 0 }}
               animate={isInView ? { width: "100%" } : { width: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
@@ -308,10 +308,10 @@ export default function ImpactSection() {
           >
             <a
               href="#join-us"
-              className="group relative inline-flex items-center overflow-hidden rounded-full bg-white px-8 py-4 font-bold text-blue-600 shadow-lg transition-all duration-300 hover:shadow-blue-300/30 hover:shadow-xl"
+              className="group relative inline-flex items-center overflow-hidden rounded-full bg-white px-8 py-4 font-bold text-[#5f5239] shadow-lg transition-all duration-300 hover:shadow-[#b3a884]/30 hover:shadow-xl"
             >
               <span className="text-lg relative z-10">Get Involved</span>
-              <span className="absolute bottom-0 left-0 h-full w-0 bg-gradient-to-r from-blue-600 to-cyan-500 transition-all duration-500 group-hover:w-full"></span>
+              <span className="absolute bottom-0 left-0 h-full w-0 bg-gradient-to-r from-[#5f5239] to-[#b3a884] transition-all duration-500 group-hover:w-full"></span>
             </a>
           </motion.div>
         </div>

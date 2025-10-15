@@ -24,10 +24,10 @@ import Image from "next/image"
 // Team data structure remains the same as before, but with added fun facts and quotes
 const executiveCore = [
     { 
-      name: "Jai Shah", 
+      name: "Rishi Sharma", 
       position: "President",
       department: "Executive",
-      image: "/jaishah-min.jpg",
+      image: "/rishisharma.jpg",
       funFact: "Love to u ❤️",
       socialLinks: {
         linkedin: "#",
@@ -36,10 +36,10 @@ const executiveCore = [
     },
     
     {
-      name: "Dhruv Shah",
+      name: "Heer Gandhi",
       position: "Secretary, Finance Head",
       department: "Executive",
-      image: "/dhruvshah.jpg",
+      image: "/heergandhi.JPG",
       funFact: "Bata bro sort karte hai 🤝",
       socialLinks: {
         linkedin: "#",
@@ -47,10 +47,10 @@ const executiveCore = [
       }
     },
     { 
-      name: "Aaron Mascarenhas", 
+      name: "Vidit Rane", 
       position: "Vice President",
       department: "Executive",
-      image: "/aaronmascarenhas.jpg",
+      image: "/viditrane.jpg",
       funFact: "Attachment Issues Expert 🧠",
       socialLinks: {
         linkedin: "#",
@@ -322,7 +322,7 @@ const executiveCore = [
     // };
     return (
       <AuroraBackground>
-        <div ref={containerRef} className="min-h-screen bg-gradient-to-b from-blue-100 to-white py-6 px-4 sm:px-6 lg:px-8 font-sans">
+        <div ref={containerRef} className="min-h-screen bg-gradient-to-b from-[#e8e2d1] to-white py-6 px-4 sm:px-6 lg:px-8 font-sans">
           <div className="relative  mx-auto">
             {/* Header */}
             <motion.div 
@@ -330,7 +330,7 @@ const executiveCore = [
               className="text-center mb-16"
             >
             
-{/* <h1 className="text-7xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-300">
+{/* <h1 className="text-7xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-[#5f5239] to-[#b3a884]">
   Meet The Team
 </h1>
 <p className="text-2xl text-gray-600 font-light">
@@ -344,7 +344,7 @@ const executiveCore = [
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
-                className="text-5xl font-bold text-center pb-10 mb-12 bg-clip-text underline text-transparent bg-gradient-to-r from-blue-800 to-blue-300"
+                className="text-5xl font-bold text-center pb-10 mb-12 bg-clip-text underline text-transparent bg-gradient-to-r from-[#3a2f1f] to-[#b3a884]"
               >
                 Executive Core
               </motion.h2>
@@ -358,7 +358,7 @@ const executiveCore = [
                       className="group relative"
                     >
                       {/* Blue frame overlay */}
-                      <div className="absolute -top-2 -right-2 w-full h-full bg-blue-400 rounded-none"></div>
+                      <div className="absolute -top-2 -right-2 w-full h-full bg-[#9b8a6b] rounded-none"></div>
 
                       {/* Main card */}
                       <div className="relative bg-white rounded-none overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl border border-gray-200">
@@ -391,7 +391,7 @@ const executiveCore = [
                             </div>
                           </div>
                         </div>
-                        <div className="p-6 bg-blue-200 rounded-[0_0_0_0] -mt-4 relative z-10 text-center">
+                        <div className="p-6 bg-[#d1c6a8] rounded-[0_0_0_0] -mt-4 relative z-10 text-center">
                           <h3 className="text-2xl font-bold text-gray-900">Rtr. {member.name}</h3>
                           <p className="text-xl text-gray-800">{member.position}</p>
                         </div>
@@ -407,14 +407,14 @@ const executiveCore = [
               <motion.h2 
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                className="text-5xl font-bold text-center mb-12 bg-clip-text underline  text-transparent bg-gradient-to-r from-blue-800 to-blue-300"
+                className="text-5xl font-bold text-center mb-12 bg-clip-text underline  text-transparent bg-gradient-to-r from-[#3a2f1f] to-[#b3a884]"
                 >
                 Board of Directors
               </motion.h2>
       
               <div className="flex justify-end mb-12">
               <Select onValueChange={setFilter}>
-                <SelectTrigger className="w-[200px] bg-gradient-to-r from-blue-500 to-blue-600 text-white hover:from-blue-600 hover:to-blue-700 text-lg py-6 rounded-md border-0">
+                <SelectTrigger className="w-[200px] bg-gradient-to-r from-[#7d6d52] to-[#5f5239] text-white hover:from-[#5f5239] hover:to-[#4a3d2a] text-lg py-6 rounded-md border-0">
                   <SelectValue placeholder="Filter by Department" />
                 </SelectTrigger>
                 <SelectContent className="bg-white text-gray-800 text-lg rounded-md border border-blue-100">
@@ -440,7 +440,7 @@ const executiveCore = [
                     className="mb-10"
                   >
                     <div className="flex items-center gap-4 mb-8">
-                      <Sparkles className="w-6 h-6 text-blue-400" />
+                      <Sparkles className="w-6 h-6 text-[#9b8a6b]" />
                       <h3 className="text-2xl font-bold text-gray-700">
                         {department}
                       </h3>
@@ -456,9 +456,9 @@ const executiveCore = [
                           whileHover={{ y: -5 }}
                         >
                           {/* Blue frame overlay */}
-                          <div className="absolute -top-3 -right-3 w-full h-full bg-blue-400 rounded-none">
+                          <div className="absolute -top-3 -right-3 w-full h-full bg-[#9b8a6b] rounded-none">
                             <motion.div
-                              className="absolute -top-1 -right-1 w-2 h-2 bg-blue-200"
+                              className="absolute -top-1 -right-1 w-2 h-2 bg-[#d1c6a8]"
                               animate={{
                                 scale: [1, 1.2, 1],
                                 opacity: [0.5, 1, 0.5],
@@ -496,7 +496,7 @@ const executiveCore = [
                                 </div>
                               </div>
                             </div>
-                            <div className="p-6 bg-white text-blue-500 relative z-10 text-center">
+                            <div className="p-6 bg-white text-[#7d6d52] relative z-10 text-center">
                               <h3 className="text-2xl font-bold">{member.name}</h3>
                               <p className="text-xl opacity-75">{member.position}</p>
                             </div>

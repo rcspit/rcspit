@@ -51,7 +51,7 @@ const ImageHeroSection = () => {
         {line.split(" ").map((word, i) => (
           <span
             key={i}
-            className={word === "Rotaract" ? "text-blue-500" : "text-white"}
+            className={word === "Rotaract" ? "text-[#7d6d52]" : "text-white"}
           >
             {word}{" "}
           </span>
@@ -115,7 +115,7 @@ const ImageHeroSection = () => {
            {/* <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="px-8 py-3 bg-blue-600 text-white rounded-full font-medium text-lg shadow-lg hover:bg-blue-700 transition-colors"
+              className="px-8 py-3 bg-[#5f5239] text-white rounded-full font-medium text-lg shadow-lg hover:bg-[#4a3d2a] transition-colors"
             >
               Join Us
             </motion.button> */}
