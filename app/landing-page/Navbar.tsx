@@ -99,7 +99,7 @@ export default function Navbar() {
               ${hasScrolled ? "w-[100%] max-w-3xl" : "w-[100%] max-w-4xl"}
               bg-white/90 backdrop-blur-md transition-all duration-300`}
             style={{
-              background: "radial-gradient(circle at center, rgba(255,255,255,0.95) 30%, rgba(219,234,254,0.85) 100%)",
+              background: "radial-gradient(circle at center, rgba(255,255,255,0.95) 30%, rgba(232,226,209,0.85) 100%)",
             }}
           >
             {/* Left Gradient Accent */}
@@ -329,7 +329,7 @@ export default function Navbar() {
                 width: `${20 + Math.random() * 30}px`,
                 height: `${20 + Math.random() * 30}px`,
                 borderRadius: Math.random() > 0.5 ? "50%" : "0%",
-                background: i % 2 === 0 ? "rgba(59, 130, 246, 0.3)" : "rgba(37, 99, 235, 0.3)",
+                background: i % 2 === 0 ? "rgba(179, 168, 132, 0.3)" : "rgba(125, 109, 82, 0.3)",
                 rotate: `${Math.random() * 360}deg`,
               }}
               animate={{

@@ -70,7 +70,7 @@ function Testimonial({
       ref={divRef}
       key={`${isInView}-${author}`}
       className={cn(
-        "flex h-fit w-fit max-w-sm flex-shrink-0 transform gap-2 rounded-xl border-2 border-cyan-100 bg-[conic-gradient(at_bottom_right,_var(--tw-gradient-stops))] from-emerald-50 via-cyan-300 to-white p-3 text-sm transition-all duration-1000 ease-in-out animate-in hover:scale-105",
+        "flex h-fit w-fit max-w-sm flex-shrink-0 transform gap-2 rounded-xl border-2 border-[#e8e2d1] bg-[conic-gradient(at_bottom_right,_var(--tw-gradient-stops))] from-[#f5f3ed] via-[#e8e2d1] to-white p-3 text-sm transition-all duration-1000 ease-in-out animate-in hover:scale-105",
         className,
       )}
     >
@@ -88,7 +88,7 @@ const Testimonials = () => {
   const lineColor = theme === "dark" ? "#ffffff12" : "#444cf710";
 
   return (
-    <div id="testimonials" className="bg-gradient-to-b from-sky-50 to-sky-300">
+    <div id="testimonials" className="bg-gradient-to-b from-[#f5f3ed] to-[#e8e2d1]">
     <div
       className="relative flex flex-col gap-2 overflow-hidden px-4 py-16 "
       style={{

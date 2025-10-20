@@ -170,7 +170,7 @@ const ImpactCard: React.FC<ImpactCardProps> = ({ icon, title, value, index }) =>
         boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.25)",
         transition: { duration: 0.3 },
       }}
-      className="group relative overflow-hidden rounded-2xl bg-white/10 p-8 shadow-xl transition-all duration-300 backdrop-blur-sm bg-gradient-to-b from-sky-50 via-blue-200 to-sky-100"
+      className="group relative overflow-hidden rounded-2xl bg-white/10 p-8 shadow-xl transition-all duration-300 backdrop-blur-sm bg-gradient-to-b from-[#f5f3ed] via-[#e8e2d1] to-[#f5f3ed]"
     >
       {/* Background gradient that animates on hover */}
       <div className="absolute inset-0 bg-gradient-to-br from-[#9b8a6b]/20 to-[#d1c6a8]/20 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
@@ -188,7 +188,7 @@ const ImpactCard: React.FC<ImpactCardProps> = ({ icon, title, value, index }) =>
 
         <motion.div variants={numberVariants} className="relative">
         <span className="relative text-4xl font-bold text-black">
-  <span className="absolute inset-0 bg-gradient-to-r from-cyan-200 to-white bg-clip-text text-transparent mix-blend-multiply">
+  <span className="absolute inset-0 bg-gradient-to-r from-[#d1c6a8] to-white bg-clip-text text-transparent mix-blend-multiply">
     {isInView ? value.toLocaleString() : "0"}
   </span>
   {isInView ? value.toLocaleString() : "0"}
