@@ -47,10 +47,10 @@ const ImageHeroSection = () => {
           transition={{ duration: 0.8, delay: 0.5 }}
           className="text-center"
         >
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-4 px-6 py-3 shadow-lg">
+          <h1 className="text-4xl md:text-6xl font-bold text-white mb-4 px-6 py-3 bg-black bg-opacity-70 rounded-lg shadow-2xl border-2 border-white border-opacity-30">
             Rotaract Club of SPIT
           </h1>
-          <p className="text-xl md:text-2xl text-white px-4 py-2 shadow-lg">
+          <p className="text-xl md:text-2xl text-white px-4 py-2 bg-black bg-opacity-60 rounded-lg shadow-xl border border-white border-opacity-20">
             Empowering Youth, Serving Community
           </p>
         </motion.div>
